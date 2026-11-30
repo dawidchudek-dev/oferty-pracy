@@ -27,6 +27,18 @@ search_keywords:
   - facylitator
   - ways of working
   - okr
+  - pmo
+  - project management office
+  - change analyst
+  - analityk zmian
+  - zarządzanie zmianą
+  - organizational change
+  - ocm
+  - adoption
+  - continuous improvement
+  - process improvement
+  - lean
+  - operating model
 
 # Rola w tytule -> punkty (0–40). Liczy się najlepsze dopasowanie.
 roles:
@@ -36,10 +48,14 @@ roles:
   - {label: Transformacja,        weight: 32, pattern: 'transformation (manager|lead|consultant|coach|director|office|officer|program)|transformac'}
   - {label: RTE / SAFe,           weight: 38, pattern: 'release train engineer|\brte\b|solution train|safe (consultant|practice|coach)|\bspc\b'}
   - {label: Agile Consultant,     weight: 38, pattern: 'agile (consultant|lead|practitioner|delivery|expert|manager|specialist|program)|ways of working|agile pmo|agility (lead|manager)'}
-  - {label: Change Manager,       weight: 36, pattern: 'change (manager|management|lead|consultant|agent|partner|specialist)|zarzadzani\w* zmian|kierownik\w* zmian'}
+  - {label: Change Manager,       weight: 36, pattern: 'change (manager|management|lead|consultant|agent|partner|specialist|coordinator|practitioner|delivery|enablement|director|expert)|\bocm\b|(business|people|organi[sz]ational) change|change (and|&) (adoption|communication)|adoption (manager|lead|specialist|consultant)|transition manager|zarzadzani\w* zmian|kierownik\w* zmian|menedzer\w* zmian|lider\w* zmian|specjalist\w* (ds\.? )?zmian|koordynator\w* (ds\.? )?zmian'}
+  - {label: Analityk zmiany,      weight: 32, pattern: 'change analyst|analityk\w* (ds\.? )?zmian|change (impact|readiness)|business change analyst'}
+  - {label: PMO Manager / Lead,   weight: 34, pattern: '(pmo|project management office|portfolio office|transformation office|\btmo\b|\bepmo\b|biur\w* projekt\w*)\W*(manager|lead|head|director|kierownik|lider|menedzer|owner)|(head|manager|lead|director|kierownik|lider|menedzer)\w* (of |of the |ds\.? )?(pmo|project management office|portfolio office|transformation office|biura projekt)'}
+  - {label: PMO,                  weight: 28, pattern: '\bpmo\b|\bepmo\b|project management office|portfolio office|transformation office|biur\w* projekt\w*|portfolio (analyst|specialist|coordinator)|project (portfolio|governance)'}
   - {label: Trener / L&D,         weight: 34, pattern: 'trener|trainer|training (manager|specialist|lead|consultant)|szkolen|facilitat|facylitat|learning (and|&) development|\bl&d\b|learning (partner|consultant|specialist|manager)|talent development'}
-  - {label: Organizational Dev.,  weight: 30, pattern: 'organi[sz]ational (development|effectiveness|change|design)|rozwoj\w* organizac|operational excellence|continuous improvement|lean (manager|consultant|lead)'}
-  - {label: OKR / Portfolio,      weight: 26, pattern: '\bokr\b|portfolio (manager|lead)|lean portfolio|\blpm\b|value stream|\bpmo\b'}
+  - {label: Organizational Dev.,  weight: 30, pattern: 'organi[sz]ational (development|effectiveness|change|design)|rozwoj\w* organizac|operational excellence|continuous improvement|lean (manager|consultant|lead|coach|expert|specialist)|process improvement|business improvement|kaizen|operating model|doskonalen\w* (proces|organizac)'}
+  - {label: OKR / Portfolio,      weight: 26, pattern: '\bokr\b|portfolio (manager|lead)|lean portfolio|\blpm\b|value stream'}
+  - {label: Iteration / Flow,     weight: 30, pattern: 'iteration manager|flow (manager|coach|lead)|kanban (coach|lead|master)|team facilitator'}
   - {label: Delivery / Program,   weight: 22, pattern: 'delivery (manager|lead)|program(me)? manager|kierownik programu|engagement manager'}
   - {label: Project Manager,      weight: 15, pattern: 'project manager|kierownik projekt|project lead'}
   - {label: Product Owner,        weight: 12, pattern: 'product owner'}
@@ -74,6 +90,8 @@ profile_keywords:
   - {pattern: 'lean portfolio|\blpm\b|portfolio', weight: 3}
   - {pattern: 'value stream', weight: 3}
   - {pattern: 'change management|zarzadzani\w* zmian|organi[sz]ational change', weight: 3}
+  - {pattern: 'prosci|adkar|kotter|change impact|change readiness|adoption', weight: 3}
+  - {pattern: 'pmo|project management office|portfolio office|raid|project governance', weight: 3}
   - {pattern: 'stakeholder|interesariusz', weight: 2}
   - {pattern: 'community of practice|\bcop\b|community', weight: 3}
   - {pattern: 'continuous improvement|ciagl\w* doskonal|retrospective|retrospektyw', weight: 2}

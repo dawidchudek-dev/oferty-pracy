@@ -18,12 +18,12 @@ a LinkedIn zabrania scrapowania w regulaminie.
 
 Ocena opiera się wyłącznie na regułach w `config.yaml`, bez AI:
 
-- **rola w tytule** (do 50 pkt): Agile Coach, Scrum Master, RTE, transformacja, change, trener/L&D…
+- **rola w tytule** (do 40 pkt): Agile Coach, Scrum Master, RTE, transformacja, change manager, analityk zmiany, PMO, trener/L&D…
 - **lokalizacja** (do 20 pkt): Kraków, zdalnie albo „rzadko w biurze”. To ostatnie wykrywane jest
   w opisie po frazach typu „2 razy w miesiącu”, „once a quarter”, „okazjonalne wizyty w biurze”.
   Hybryda w innym mieście z biurem co tydzień jest ukrywana. Hybryda bez podanej częstotliwości
   trafia do grupy **Do sprawdzenia**.
-- **zgodność z CV** (do 20 pkt): SAFe, PI Planning, OKR, warsztaty, facylitacja, Jira, Azure DevOps…
+- **zgodność z CV** (do 40 pkt): SAFe, PI Planning, OKR, warsztaty, facylitacja, Jira, Azure DevOps…
 - **widełki** (do 8 pkt). Oferty z górną granicą poniżej 15 000 zł są ukrywane, a oferty bez widełek zostają.
 - **kary**: rola techniczna, junior, wymagany niemiecki/francuski, change management w sensie ITIL.
 
