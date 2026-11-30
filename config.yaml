@@ -1,0 +1,103 @@
+# ─────────────────────────────────────────────────────────────
+#  Preferencje agenta ofert pracy. Edytuj śmiało — każde
+#  uruchomienie czyta ten plik od nowa.
+#  Wzorce (pattern) to wyrażenia regularne sprawdzane na tytule
+#  oferty zapisanym małymi literami i bez polskich znaków
+#  (np. "Kraków" -> "krakow", "szkoleń" -> "szkolen").
+# ─────────────────────────────────────────────────────────────
+
+min_salary_pln: 15000        # oferty z górną granicą widełek poniżej tej kwoty są ukrywane
+min_score: 30                # oferty z niższym wynikiem nie trafiają na stronę
+home_city: krakow
+new_days: 2                  # przez ile dni oferta ma oznaczenie NOWA
+max_details_per_run: 250     # ile opisów ofert pobierać w jednym przebiegu
+
+# Hasła wyszukiwania na job boardach (justjoin, rocketjobs, nofluffjobs)
+search_keywords:
+  - scrum master
+  - agile coach
+  - agile
+  - release train engineer
+  - delivery lead
+  - transformation
+  - change manager
+  - change management
+  - trener
+  - trainer
+  - facylitator
+  - ways of working
+  - okr
+
+# Rola w tytule -> punkty (0–40). Liczy się najlepsze dopasowanie.
+roles:
+  - {label: Agile Coach,          weight: 40, pattern: 'agile coach|enterprise coach|team coach|lean[- ]agile coach|scrum coach|agility coach'}
+  - {label: Scrum Master,         weight: 38, pattern: 'scrum ?master'}
+  - {label: Transformacja Agile,  weight: 40, pattern: '(agile|organi[sz]ational|business|enterprise|digital|operating model|ways of working) transformation|transformac\w* (agil|organiz|zwinn)|lider\w* transformac'}
+  - {label: Transformacja,        weight: 32, pattern: 'transformation (manager|lead|consultant|coach|director|office|officer|program)|transformac'}
+  - {label: RTE / SAFe,           weight: 38, pattern: 'release train engineer|\brte\b|solution train|safe (consultant|practice|coach)|\bspc\b'}
+  - {label: Agile Consultant,     weight: 38, pattern: 'agile (consultant|lead|practitioner|delivery|expert|manager|specialist|program)|ways of working|agile pmo|agility (lead|manager)'}
+  - {label: Change Manager,       weight: 36, pattern: 'change (manager|management|lead|consultant|agent|partner|specialist)|zarzadzani\w* zmian|kierownik\w* zmian'}
+  - {label: Trener / L&D,         weight: 34, pattern: 'trener|trainer|training (manager|specialist|lead|consultant)|szkolen|facilitat|facylitat|learning (and|&) development|\bl&d\b|learning (partner|consultant|specialist|manager)|talent development'}
+  - {label: Organizational Dev.,  weight: 30, pattern: 'organi[sz]ational (development|effectiveness|change|design)|rozwoj\w* organizac|operational excellence|continuous improvement|lean (manager|consultant|lead)'}
+  - {label: OKR / Portfolio,      weight: 26, pattern: '\bokr\b|portfolio (manager|lead)|lean portfolio|\blpm\b|value stream|\bpmo\b'}
+  - {label: Delivery / Program,   weight: 22, pattern: 'delivery (manager|lead)|program(me)? manager|kierownik programu|engagement manager'}
+  - {label: Project Manager,      weight: 15, pattern: 'project manager|kierownik projekt|project lead'}
+  - {label: Product Owner,        weight: 12, pattern: 'product owner'}
+
+# Słowa w tytule, które oznaczają inną rolę lub branżę (odejmowane punkty).
+# Poziomu stanowiska (analyst, associate, support…) celowo nie karzemy:
+# o wyniku decyduje zgodność opisu z doświadczeniem z CV.
+title_penalties:
+  - {pattern: 'developer|engineer|programist|inzynier|tester|\bqa\b|architect|devops|administrator', points: -25, reason: 'rola techniczna', unless: 'release train engineer|scrum master|agile coach'}
+  - {pattern: 'junior|intern|stazyst|praktyk', points: -25, reason: 'poziom junior'}
+  - {pattern: 'sales|sprzedaz|handlow|personalny|fitness|kierowc|jazdy|nauczyciel|teacher|fryzj|kosmetyk|medyczn|bhp|operator|magazyn|produkcj|kuchni|barista', points: -40, reason: 'inna branża'}
+  - {pattern: 'security|cyber|\berp\b|\bifs\b|s/4|migration|\br2r\b|\bs2p\b|\bp2p\b|finance|finans|procurement|zakup|accounting|ksiegow|payroll|\bsap\b', points: -15, reason: 'transformacja/zmiana techniczna lub domenowa', only_if_title: 'transform|change|zmian'}
+
+# Doświadczenie z CV szukane w tytule, wymaganiach i opisie oferty.
+# Waga = punkty za trafienie; suma maks. profile_keywords_max.
+profile_keywords_max: 40
+profile_keywords:
+  # rdzeń doświadczenia (ALDI, Spyrosoft, HSBC)
+  - {pattern: 'safe|scaled agile', weight: 5}
+  - {pattern: 'pi planning|program increment|pi event', weight: 5}
+  - {pattern: 'release train|\bart\b|\brte\b', weight: 4}
+  - {pattern: 'agile transformation|transformation|transformac', weight: 4}
+  - {pattern: 'coaching|coach', weight: 4}
+  - {pattern: 'training|szkolen|trainer|trener', weight: 4}
+  - {pattern: 'workshop|warsztat', weight: 4}
+  - {pattern: 'facilitat|facylit', weight: 4}
+  - {pattern: 'multiple teams|several teams|many teams|cross[- ]team|wielu zespol|kilku zespol|team of teams', weight: 4}
+  - {pattern: 'dependenc|zaleznosci', weight: 3}
+  - {pattern: 'okr', weight: 3}
+  - {pattern: 'scrum', weight: 3}
+  - {pattern: 'kanban', weight: 2}
+  - {pattern: 'lean portfolio|\blpm\b|portfolio', weight: 3}
+  - {pattern: 'value stream', weight: 3}
+  - {pattern: 'change management|zarzadzani\w* zmian|organi[sz]ational change', weight: 3}
+  - {pattern: 'stakeholder|interesariusz', weight: 2}
+  - {pattern: 'community of practice|\bcop\b|community', weight: 3}
+  - {pattern: 'continuous improvement|ciagl\w* doskonal|retrospective|retrospektyw', weight: 2}
+  - {pattern: 'onboarding', weight: 2}
+  - {pattern: 'kpi|metrics|metryk|flow metrics|predictability', weight: 2}
+  - {pattern: 'governance|reporting|raportow', weight: 2}
+  - {pattern: 'jira', weight: 2}
+  - {pattern: 'azure devops|\bado\b', weight: 2}
+  - {pattern: 'psm|professional scrum|spc|sa certif|safe agilist|safe scrum master', weight: 2}
+  - {pattern: 'english|angielsk', weight: 1}
+
+# Kary na podstawie opisu
+description_penalties:
+  - {pattern: '(german|niemieck\w*|french|francusk\w*|dutch|niderlandzk\w*|swedish|szwedzk\w*|danish|dunsk\w*|norweg\w*|norwegian|finnish|finsk\w*)[^.\n]{0,60}(required|must|fluent|biegl|wymagan|c1|b2|native)', points: -15, reason: 'wymagany inny język'}
+  - {pattern: '\bitil\b|change advisory|\bcab\b|servicenow change|itsm', points: -20, reason: 'change management w sensie ITIL', only_if_title: 'change'}
+
+# ─── Agencje rekrutacyjne i pośrednicy ───────────────────────
+# Oferty nie są ukrywane ani karane punktowo — dostają etykietę,
+# a na stronie możesz je wyłączyć przyciskami „Agencje” / „Pośrednicy”.
+# Wzorce sprawdzane na nazwie firmy (małe litery, bez polskich znaków).
+agencies:
+  recruitment:   # agencje rekrutacyjne / zatrudnienia
+    names: 'antal|\bhays\b|michael page|page (group|executive|personnel)|randstad|adecco|manpower|experis|devire|grafton|robert walters|robert half|\bhunters\b|talent place|\bhrk\b|sthree|harvey nash|verita hr|job solutions|awareson|peopletrust|hr hints|gi group|trenkwalder|work ?service|\bcpl\b|lugera|winged it|jobsquare|recruit|rekrut|headhunt|executive search|\bhrc\b|\bitlt\b|social elite|agencja pracy|kraz'
+    text: '\bkraz\b|nr rejestru agencji|agencj\w* (zatrudnienia|pracy tymczasowej)|certyfikat agencji'
+  intermediary:  # outsourcing IT / body leasing / rekrutacja dla klienta
+    names: 'link group|emagine|b2bnetwork|\bdcg\b|\bitds\b|connectis|cyclad|optiveum|team connect|upvanta|nexio|\brits\b|p&p solutions|act digital|square one|mindbox|\balten\b|\bastek\b|youriteams|\b7n\b|^sii\b|sii polska|crestt|ework|edge one|singu|darize|onex group|remodevs|algoteque|er group|in4ge|bluestaff|hicron staff|inuits|polcode staff'
+    text: 'rekrutujemy dla (naszego )?klienta|recruit\w* (on behalf of|for) (our|a) client|on behalf of our client|w imieniu (naszego )?klienta|nasz klient,? (to|jest|lider|firma|miedzynarod|globaln|wiodac)|dla naszego klienta,? (miedzynarod|globaln|lidera|wiodac|firmy|z branz|dzialajac)|for our client,? an? |our client,? an? (leading|global|international|well)|our client is an? '

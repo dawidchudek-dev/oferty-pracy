@@ -1,0 +1,321 @@
+# ats  id  Company name   — candidates checked by tools/verify_companies.py
+greenhouse datadog Datadog
+greenhouse gitlab GitLab
+greenhouse cloudflare Cloudflare
+greenhouse elastic Elastic
+greenhouse grafanalabs Grafana Labs
+greenhouse contentsquare Contentsquare
+greenhouse docplanner Docplanner
+greenhouse brainly Brainly
+greenhouse booksy Booksy
+greenhouse miro Miro
+greenhouse n26 N26
+greenhouse toptal Toptal
+greenhouse airbnb Airbnb
+greenhouse stripe Stripe
+greenhouse deliveryhero Delivery Hero
+greenhouse glovo Glovo
+greenhouse getyourguide GetYourGuide
+greenhouse celonis Celonis
+greenhouse sumup SumUp
+greenhouse box Box
+greenhouse checkoutcom Checkout.com
+greenhouse auto1 AUTO1 Group
+greenhouse synerise Synerise
+greenhouse intercom Intercom
+greenhouse squarespace Squarespace
+greenhouse doctolib Doctolib
+greenhouse pleo Pleo
+greenhouse payhawk Payhawk
+greenhouse hotjar Hotjar
+greenhouse toggl Toggl
+greenhouse vercel Vercel
+greenhouse unity3d Unity
+greenhouse dynatrace Dynatrace
+greenhouse revolut Revolut
+greenhouse ocado Ocado Technology
+greenhouse kainos Kainos
+greenhouse spyrosoft Spyrosoft
+greenhouse vmlyr VML
+greenhouse sabre Sabre
+greenhouse akamai Akamai
+greenhouse hubspot HubSpot
+greenhouse samsara Samsara
+greenhouse okta Okta
+greenhouse mongodb MongoDB
+greenhouse twilio Twilio
+greenhouse dropbox Dropbox
+greenhouse coinbase Coinbase
+greenhouse reddit Reddit
+greenhouse duolingo Duolingo
+greenhouse figma Figma
+greenhouse databricks Databricks
+greenhouse confluent Confluent
+greenhouse netguru Netguru
+greenhouse tooploox Tooploox
+greenhouse xtb XTB
+greenhouse livechat LiveChat
+greenhouse text Text (LiveChat)
+greenhouse zendesk Zendesk
+greenhouse doodle Doodle
+greenhouse remotecom Remote.com
+greenhouse deel Deel
+greenhouse wolt Wolt
+greenhouse bolt Bolt
+greenhouse veeam Veeam
+greenhouse cognite Cognite
+greenhouse addepar Addepar
+greenhouse paysend Paysend
+greenhouse kraken Kraken
+greenhouse ramp Ramp
+greenhouse personio Personio
+greenhouse moodys Moody's
+greenhouse affirm Affirm
+greenhouse hellofresh HelloFresh
+greenhouse sennder sennder
+greenhouse trivago trivago
+greenhouse zalando Zalando
+greenhouse adyen Adyen
+greenhouse beamery Beamery
+greenhouse wiz Wiz
+greenhouse ework eWork
+lever spotify Spotify
+lever palantir Palantir
+lever brainly Brainly
+lever codilime CodiLime
+lever ocadogroup Ocado
+lever applause Applause
+lever xtb XTB
+lever netguru Netguru
+lever kinaxis Kinaxis
+lever egnyte Egnyte
+lever plaid Plaid
+lever voodoo Voodoo
+lever binance Binance
+lever 10clouds 10Clouds
+lever stx-next STX Next
+lever 7n 7N
+lever mobiquity Mobiquity
+lever welocalize Welocalize
+lever sonarsource SonarSource
+lever pipedrive Pipedrive
+lever veepee Veepee
+lever luxoft Luxoft
+lever tide Tide
+lever lingaro Lingaro
+lever hitachivantara Hitachi Vantara
+lever cleverbridge cleverbridge
+workable spyrosoft Spyrosoft
+workable software-mind Software Mind
+workable tooploox Tooploox
+workable codete Codete
+workable hycom Hycom
+workable sunscrapers Sunscrapers
+workable future-processing Future Processing
+workable boldare Boldare
+workable netguru Netguru
+workable 10clouds 10Clouds
+workable stxnext STX Next
+workable miquido Miquido
+workable apptension Apptension
+workable itmagination ITMAGINATION
+workable grapeup Grape Up
+workable deviniti Deviniti
+workable sollers Sollers Consulting
+workable ework eWork
+workable divante Divante
+workable 3soft 3Soft
+workable inpost InPost
+workable docplanner Docplanner
+workable brainhub Brainhub
+workable 7bulls 7bulls
+workable scalac Scalac
+workable siili Siili
+workable fingo Fingo
+workable craftware Craftware
+workable britenet Britenet
+workable synerise Synerise
+smartrecruiters Allegro Allegro
+smartrecruiters Visa Visa
+smartrecruiters BoschGroup Bosch
+smartrecruiters ServiceNow ServiceNow
+smartrecruiters Equinix Equinix
+smartrecruiters IKEA IKEA
+smartrecruiters Sii Sii
+smartrecruiters NokiaGroup Nokia
+smartrecruiters LPP LPP
+smartrecruiters PwC PwC
+smartrecruiters Comarch Comarch
+smartrecruiters Aptiv Aptiv
+smartrecruiters Capgemini Capgemini
+smartrecruiters ABB ABB
+smartrecruiters Heineken Heineken
+smartrecruiters McDonaldsCorporation McDonald's
+smartrecruiters Ryanair Ryanair
+smartrecruiters Philips Philips
+smartrecruiters Ocado Ocado
+smartrecruiters EPAMSystems EPAM
+smartrecruiters Luxoft Luxoft
+smartrecruiters SoftwareMind Software Mind
+smartrecruiters Cognizant Cognizant
+smartrecruiters Accenture Accenture
+smartrecruiters Deloitte Deloitte
+smartrecruiters EY EY
+smartrecruiters KPMG KPMG
+smartrecruiters Avenga Avenga
+smartrecruiters Endava Endava
+smartrecruiters Globant Globant
+smartrecruiters SIXT SIXT
+smartrecruiters Lufthansa Lufthansa
+smartrecruiters ShellCareers Shell
+smartrecruiters Euroclear Euroclear
+smartrecruiters Grupa_Pracuj Grupa Pracuj
+smartrecruiters eobuwie eobuwie
+smartrecruiters Sabre Sabre
+smartrecruiters CiscoSystems Cisco
+smartrecruiters Avaloq Avaloq
+smartrecruiters TMobile T-Mobile
+smartrecruiters Orange Orange
+smartrecruiters PKO PKO
+smartrecruiters mBank mBank
+smartrecruiters ING ING
+smartrecruiters Santander Santander
+smartrecruiters Brown-Forman Brown-Forman
+smartrecruiters AstraZeneca AstraZeneca
+smartrecruiters Kyndryl Kyndryl
+smartrecruiters Atos Atos
+smartrecruiters Hitachi Hitachi
+smartrecruiters Fujitsu Fujitsu
+smartrecruiters Sygnity Sygnity
+smartrecruiters Asseco Asseco
+smartrecruiters Billennium Billennium
+smartrecruiters TransitionTechnologies Transition Technologies
+smartrecruiters Ericsson Ericsson
+smartrecruiters ITDS ITDS
+smartrecruiters Lingaro Lingaro
+smartrecruiters Unit4 Unit4
+smartrecruiters Bayer Bayer
+smartrecruiters PMI PMI
+smartrecruiters Valeo Valeo
+smartrecruiters Aon Aon
+smartrecruiters UBS UBS
+smartrecruiters HSBC HSBC
+smartrecruiters StateStreet State Street
+smartrecruiters Electrolux Electrolux
+ashby revolut Revolut
+ashby docplanner Docplanner
+ashby elevenlabs ElevenLabs
+ashby synthesia Synthesia
+ashby deel Deel
+ashby linear Linear
+ashby n8n n8n
+ashby supabase Supabase
+ashby posthog PostHog
+ashby notion Notion
+ashby ramp Ramp
+ashby bolt Bolt
+ashby zapier Zapier
+ashby cohere Cohere
+ashby openai OpenAI
+ashby anthropic Anthropic
+ashby lovable Lovable
+ashby booksy Booksy
+ashby brainly Brainly
+ashby ocado Ocado
+ashby pleo Pleo
+ashby hotjar Hotjar
+ashby contentsquare Contentsquare
+ashby omnicalculator Omni Calculator
+ashby surfer Surfer
+ashby tidio Tidio
+ashby livespace Livespace
+ashby nomagic Nomagic
+ashby packhelp Packhelp
+ashby autenti Autenti
+ashby pragmaticcoders Pragmatic Coders
+recruitee tidio Tidio
+recruitee 10clouds 10Clouds
+recruitee spyrosoft Spyrosoft
+recruitee monterail Monterail
+recruitee netguru Netguru
+recruitee polcode Polcode
+recruitee profilsoftware Profil Software
+recruitee tooploox Tooploox
+recruitee vazco Vazco
+recruitee g2a G2A
+recruitee holisticon Holisticon
+recruitee pragmaticcoders Pragmatic Coders
+recruitee tensquaregames Ten Square Games
+recruitee codete Codete
+teamtailor ework eWork
+teamtailor 7n 7N
+teamtailor sii Sii
+teamtailor solita Solita
+teamtailor nordcloud Nordcloud
+teamtailor tietoevry Tietoevry
+teamtailor knowit Knowit
+teamtailor spyrosoft Spyrosoft
+teamtailor qualitest Qualitest
+teamtailor netcompany Netcompany
+teamtailor devire Devire
+teamtailor itds ITDS
+teamtailor britenet Britenet
+teamtailor sollers Sollers
+personio grapeup Grape Up
+personio sunscrapers Sunscrapers
+personio boldare Boldare
+personio applover Applover
+personio inpost InPost
+personio 10clouds 10Clouds
+personio software-mind Software Mind
+workday motorolasolutions/wd5/Careers Motorola Solutions
+workday sabre/wd1/SabreJobs Sabre
+workday hsbc/wd3/external HSBC
+workday statestreet/wd1/Global State Street
+workday akamai/wd1/akamai_careers Akamai
+workday aptiv/wd5/APTIV_CAREERS Aptiv
+workday philips/wd3/jobs-and-careers Philips
+workday shell/wd3/ShellCareers Shell
+workday mastercard/wd1/CorporateCareers Mastercard
+workday intel/wd1/External Intel
+workday nvidia/wd5/NVIDIAExternalCareerSite NVIDIA
+workday salesforce/wd12/External_Career_Site Salesforce
+workday jll/wd1/jllcareers JLL
+workday lseg/wd3/Careers LSEG
+workday bristolmyerssquibb/wd5/BMS Bristol Myers Squibb
+workday astrazeneca/wd3/Careers AstraZeneca
+workday gsk/wd5/GSKCareers GSK
+workday equinix/wd1/External Equinix
+workday workday/wd5/Workday Workday
+workday autodesk/wd1/Ext Autodesk
+workday electrolux/wd3/Electrolux_Careers Electrolux
+workday pmi/wd3/PMI Philip Morris International
+workday abb/wd3/external ABB
+workday rockwellautomation/wd1/External_Rockwell_Automation Rockwell Automation
+workday aon/wd1/AON_Careers Aon
+workday kainos/wd3/kainos Kainos
+workday thomsonreuters/wd5/External_Career_Site Thomson Reuters
+workday bnymellon/wd1/BNY_Careers BNY
+workday unit4/wd3/Unit4 Unit4
+workday hitachienergy/wd3/Hitachi_Energy Hitachi Energy
+workday euroclear/wd3/Euroclear Euroclear
+workday ubs/wd3/UBS_Experienced_Professionals UBS
+workday kyndryl/wd5/KyndrylProfessionalCareers Kyndryl
+workday dentsplysirona/wd1/DSCareers Dentsply Sirona
+workday cognizant/wd1/Cognizant Cognizant
+workday heineken/wd3/HEINEKEN Heineken
+workday lufthansa/wd3/Lufthansa Lufthansa
+workday relx/wd3/relx RELX
+workday pfizer/wd1/PfizerCareers Pfizer
+workday roche/wd3/roche-ext Roche
+workday zurich/wd3/Zurich Zurich
+workday fis/wd5/FIS_Careers FIS
+workday dolby/wd1/Dolby Dolby
+workday ciena/wd5/Careers Ciena
+workday cadence/wd1/External_Careers Cadence
+workday ericsson/wd3/External Ericsson
+workday comscore/wd1/Comscore Comscore
+workday ingka/wd3/IKEA_Careers IKEA
+workday grunenthal/wd3/Grunenthal Grünenthal
+workday bat/wd3/BAT_Careers BAT
+workday unilever/wd3/Unilever Unilever
