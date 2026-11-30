@@ -319,3 +319,50 @@ workday ingka/wd3/IKEA_Careers IKEA
 workday grunenthal/wd3/Grunenthal Grünenthal
 workday bat/wd3/BAT_Careers BAT
 workday unilever/wd3/Unilever Unilever
+workday shell/wd3/ShellCareers Shell
+workday cisco/wd5/Cisco_Careers Cisco
+workday bbh/wd5/BBH Brown Brothers Harriman
+workday accenture/wd103/AccentureCareers Accenture
+workday kyndryl/wd5/KyndrylProfessionalCareers Kyndryl
+workday autodesk/wd1/Ext Autodesk
+workday electrolux/wd3/ElectroluxCareerSite Electrolux
+workday visa/wd5/Visa Visa
+workday ms/wd5/External Morgan Stanley
+workday ing/wd3/ICSGBLCOR ING
+workday santander/wd3/SantanderCareers Santander
+workday db/wd3/DBWebsite Deutsche Bank
+workday barclays/wd3/External_Career_Site_Barclays Barclays
+workday broadridge/wd5/Careers Broadridge
+workday fis/wd5/SearchJobs FIS
+workday fiserv/wd5/EXT Fiserv
+workday equiniti/wd3/Opportunities Equiniti
+workday pwc/wd3/Global_Experienced_Careers PwC
+workday baxter/wd1/baxter Baxter
+workday zendesk/wd1/zendesk Zendesk
+workday hp/wd5/ExternalCareerSite HP
+workday hpe/wd5/Jobsathpe HPE
+workday 3m/wd1/Search 3M
+workday mars/wd3/ExternalPrivate1 Mars
+workday pg/wd5/1000 Procter & Gamble
+workday unilever/wd3/Unilever_Experienced_Professionals Unilever
+workday novartis/wd3/Novartis_Careers Novartis
+workday sanofi/wd3/SanofiCareers Sanofi
+workday bayer/wd103/Bayer_External_Career_Site Bayer
+workday msd/wd5/SearchJobs MSD
+workday jabil/wd5/Jabil_Careers Jabil
+workday valeo/wd3/valeo_jobs Valeo
+workday gartner/wd5/EXT Gartner
+workday transperfect/wd5/transperfect TransPerfect
+workday centrica/wd3/Centrica Centrica
+workday shell/wd3/ShellCareers Shell
+workday citi/wd5/2 Citi
+workday abb/wd3/External_Career_Page ABB
+oracle jpmc.fa.oraclecloud.com/CX_1001 JPMorgan Chase
+oracle eofe.fa.us2.oraclecloud.com/BNY-Careers BNY
+oracle fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/CX_1 Nokia
+phenom jobs.thermofisher.com/global/en Thermo Fisher Scientific
+phenom careers.marsh.com/eu/en Marsh McLennan
+jibe jobs.aon.com Aon
+capgemini pl-pl Capgemini
+phenom jobs.thermofisher.com/global/en Thermo Fisher Scientific
+phenom careers.marsh.com/eu/en Marsh McLennan

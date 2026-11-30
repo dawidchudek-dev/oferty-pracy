@@ -1,5 +1,14 @@
 # Companies whose career pages are checked every run (only offers in Poland are kept).
 # Add more with tools/candidates.txt + `python -m tools.verify_companies`.
+- name: 3M
+  ats: workday
+  id: 3m/wd1/Search
+- name: ABB
+  ats: workday
+  id: abb/wd3/External_Career_Page
+- name: Accenture
+  ats: workday
+  id: accenture/wd103/AccentureCareers
 - name: Adyen
   ats: greenhouse
   id: adyen
@@ -9,12 +18,24 @@
 - name: Allegro
   ats: smartrecruiters
   id: Allegro
+- name: Aon
+  ats: jibe
+  id: jobs.aon.com
 - name: Aptiv
   ats: workday
   id: aptiv/wd5/APTIV_CAREERS
 - name: AstraZeneca
   ats: workday
   id: astrazeneca/wd3/Careers
+- name: Baxter
+  ats: workday
+  id: baxter/wd1/baxter
+- name: Bayer
+  ats: workday
+  id: bayer/wd103/Bayer_External_Career_Site
+- name: BNY
+  ats: oracle
+  id: eofe.fa.us2.oraclecloud.com/BNY-Careers
 - name: Bosch
   ats: smartrecruiters
   id: BoschGroup
@@ -24,12 +45,30 @@
 - name: Bristol Myers Squibb
   ats: workday
   id: bristolmyerssquibb/wd5/BMS
+- name: Broadridge
+  ats: workday
+  id: broadridge/wd5/Careers
+- name: Brown Brothers Harriman
+  ats: workday
+  id: bbh/wd5/BBH
 - name: Cadence
   ats: workday
   id: cadence/wd1/External_Careers
+- name: Capgemini
+  ats: capgemini
+  id: pl-pl
+- name: Cisco
+  ats: workday
+  id: cisco/wd5/Cisco_Careers
+- name: Citi
+  ats: workday
+  id: citi/wd5/2
 - name: Datadog
   ats: greenhouse
   id: datadog
+- name: Deutsche Bank
+  ats: workday
+  id: db/wd3/DBWebsite
 - name: Docplanner
   ats: ashby
   id: docplanner
@@ -39,6 +78,9 @@
 - name: Elastic
   ats: greenhouse
   id: elastic
+- name: Electrolux
+  ats: workday
+  id: electrolux/wd3/ElectroluxCareerSite
 - name: ElevenLabs
   ats: ashby
   id: elevenlabs
@@ -48,6 +90,12 @@
 - name: Equinix
   ats: workday
   id: equinix/wd1/External
+- name: Fiserv
+  ats: workday
+  id: fiserv/wd5/EXT
+- name: Gartner
+  ats: workday
+  id: gartner/wd5/EXT
 - name: GitLab
   ats: greenhouse
   id: gitlab
@@ -57,18 +105,36 @@
 - name: HelloFresh
   ats: greenhouse
   id: hellofresh
+- name: HP
+  ats: workday
+  id: hp/wd5/ExternalCareerSite
+- name: HPE
+  ats: workday
+  id: hpe/wd5/Jobsathpe
+- name: ING
+  ats: workday
+  id: ing/wd3/ICSGBLCOR
 - name: Intel
   ats: workday
   id: intel/wd1/External
+- name: Jabil
+  ats: workday
+  id: jabil/wd5/Jabil_Careers
 - name: JLL
   ats: workday
   id: jll/wd1/jllcareers
+- name: JPMorgan Chase
+  ats: oracle
+  id: jpmc.fa.oraclecloud.com/CX_1001
 - name: Lingaro
   ats: smartrecruiters
   id: Lingaro
 - name: LSEG
   ats: workday
   id: lseg/wd3/Careers
+- name: Marsh McLennan
+  ats: phenom
+  id: careers.marsh.com/eu/en
 - name: Mastercard
   ats: workday
   id: mastercard/wd1/CorporateCareers
@@ -78,12 +144,21 @@
 - name: Motorola Solutions
   ats: workday
   id: motorolasolutions/wd5/Careers
+- name: MSD
+  ats: workday
+  id: msd/wd5/SearchJobs
 - name: n8n
   ats: ashby
   id: n8n
 - name: Netguru
   ats: workable
   id: netguru
+- name: Nokia
+  ats: oracle
+  id: fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/CX_1
+- name: Novartis
+  ats: workday
+  id: novartis/wd3/Novartis_Careers
 - name: NVIDIA
   ats: workday
   id: nvidia/wd5/NVIDIAExternalCareerSite
@@ -99,6 +174,12 @@
 - name: Philips
   ats: workday
   id: philips/wd3/jobs-and-careers
+- name: Procter & Gamble
+  ats: workday
+  id: pg/wd5/1000
+- name: PwC
+  ats: workday
+  id: pwc/wd3/Global_Experienced_Careers
 - name: RELX
   ats: workday
   id: relx/wd3/relx
@@ -117,9 +198,18 @@
 - name: Samsara
   ats: greenhouse
   id: samsara
+- name: Sanofi
+  ats: workday
+  id: sanofi/wd3/SanofiCareers
+- name: Santander
+  ats: workday
+  id: santander/wd3/SantanderCareers
 - name: ServiceNow
   ats: smartrecruiters
   id: ServiceNow
+- name: Shell
+  ats: workday
+  id: shell/wd3/ShellCareers
 - name: Software Mind
   ats: smartrecruiters
   id: SoftwareMind
@@ -132,9 +222,24 @@
 - name: SumUp
   ats: greenhouse
   id: sumup
+- name: Thermo Fisher Scientific
+  ats: phenom
+  id: jobs.thermofisher.com/global/en
+- name: TransPerfect
+  ats: workday
+  id: transperfect/wd5/transperfect
+- name: Valeo
+  ats: workday
+  id: valeo/wd3/valeo_jobs
+- name: Visa
+  ats: workday
+  id: visa/wd5/Visa
 - name: Wolt
   ats: greenhouse
   id: wolt
 - name: Workday
   ats: workday
   id: workday/wd5/Workday
+- name: Zendesk
+  ats: workday
+  id: zendesk/wd1/zendesk

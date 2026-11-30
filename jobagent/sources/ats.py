@@ -104,21 +104,43 @@ def workday(c):
     base = f"https://{tenant}.{wd}.myworkdayjobs.com"
     api = f"{base}/wday/cxs/{tenant}/{site}/jobs"
     seen = set()
-    for text in c.get("search") or ["Poland", "Krakow", "Polska"]:
+    # Prefer the site's own country/location filter: location names like
+    # "Shell Business Operations-DOT" or "2 Locations" don't say "Poland".
+    facets = _workday_pl_facets(net.post_json(api, {"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": ""}))
+    queries = [(f, "") for f in facets] or [({}, t) for t in c.get("search") or ["Poland", "Krakow", "Polska"]]
+    for applied, text in queries:
         offset = 0
         while offset < 400:
-            d = net.post_json(api, {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": text})
+            d = net.post_json(api, {"appliedFacets": applied, "limit": 20, "offset": offset, "searchText": text})
             posts = d.get("jobPostings", [])
             for j in posts:
                 if not j.get("externalPath") or not j.get("title") or j["externalPath"] in seen:
                     continue
                 seen.add(j["externalPath"])
-                yield dict(title=j["title"], loc=f"{j.get('locationsText', '')} {j.get('remoteType', '')}",
+                yield dict(title=j["title"], loc=f"{j.get('locationsText', '')} {j.get('remoteType', '')} {'Poland' if applied else ''}",
                            url=f"{base}/{site}{j['externalPath']}", published="", desc="",
                            _detail=f"{base}/wday/cxs/{tenant}/{site}{j['externalPath']}")
             offset += 20
             if len(posts) < 20:
                 break
+
+
+def _workday_pl_facets(d):
+    """Country-level facet values for Poland, e.g. [{"locationCountry": ["<id>"]}]."""
+    def walk(facets):
+        for f in facets or []:
+            param = f.get("facetParameter", "")
+            for v in f.get("values") or []:
+                if "values" in v:  # nested group, e.g. locationMainGroup -> locationCountry
+                    yield from walk([v])
+                else:
+                    yield param, v
+
+    out = []
+    for p, v in walk(d.get("facets")):
+        if ("ountry" in p or "ocation" in p) and fold(v.get("descriptor") or "") in ("poland", "polska"):
+            out.append({p: [v["id"]]})
+    return out[:1]
 
 
 def personio(c):
@@ -131,6 +153,87 @@ def personio(c):
                    desc=strip_html(" ".join(re.findall(r"<value>(.*?)</value>", p, re.S))))
 
 
+def oracle(c):
+    """Oracle HCM Candidate Experience. id = "<host>/<siteNumber>",
+    e.g. jpmc.fa.oraclecloud.com/CX_1001 (taken from .../hcmUI/CandidateExperience/en/sites/CX_1001)."""
+    host, site = c["id"].rsplit("/", 1)
+    offset = 0
+    while offset < 500:
+        url = (f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
+               f"&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber={site},"
+               f"location=Poland,limit=25,offset={offset},sortBy=POSTING_DATES_DESC")
+        d = (net.get_json(url).get("items") or [{}])[0]
+        reqs = d.get("requisitionList") or []
+        for j in reqs:
+            locs = " ".join([j.get("PrimaryLocation") or ""] + [s.get("Name", "") for s in j.get("secondaryLocations") or []])
+            yield dict(title=j["Title"], loc=f"{locs} {j.get('WorkplaceType') or ''}",
+                       url=f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{j['Id']}",
+                       published=(j.get("PostedDate") or "")[:10], desc=j.get("ShortDescriptionStr") or "",
+                       _detail=f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all"
+                               f"&onlyData=true&finder=ById;Id=%22{j['Id']}%22,siteNumber={site}")
+        offset += 25
+        if len(reqs) < 25 or offset >= d.get("TotalJobsCount", 0):
+            break
+
+
+def phenom(c):
+    """Phenom People career sites. id = "<host>/<country>/<lang>", e.g. careers.abb/global/en."""
+    host, country, lang = c["id"].rsplit("/", 2)
+    offset = 0
+    while offset < 500:
+        body = {"lang": f"{lang}_{country}", "deviceType": "desktop", "country": country, "pageName": "search-results",
+                "ddoKey": "refineSearch", "sortBy": "Most recent", "subsearch": "", "from": offset, "jobs": True,
+                "counts": False, "all_fields": [], "size": 50, "clearAll": False, "jdsource": "facets",
+                "isSliderEnable": False, "pageId": "page", "siteType": "external", "keywords": "", "global": True,
+                "selected_fields": {"country": ["Poland"]}, "locationData": {}}
+        d = (net.post_json(f"https://{host}/widgets", body).get("refineSearch") or {})
+        jobs = (d.get("data") or {}).get("jobs") or []
+        for j in jobs:
+            yield dict(title=j["title"], loc=f"{j.get('cityCountry') or j.get('location') or ''} Poland {j.get('workplaceType') or ''}",
+                       url=f"https://{host}/{country}/{lang}/job/{j['jobId']}",
+                       published=(j.get("postedDate") or "")[:10],
+                       desc=f"{j.get('descriptionTeaser') or ''} {_skills(j.get('ml_skills'))}")
+        offset += 50
+        if len(jobs) < 50 or offset >= d.get("totalHits", 0):
+            break
+
+
+def _skills(v):
+    if isinstance(v, list):
+        return " ".join(map(str, v))
+    return " ".join(re.findall(r"'([^']+)'", v or ""))
+
+
+def jibe(c):
+    """Jibe / iCIMS career sites with /api/jobs (e.g. jobs.aon.com). id = host."""
+    page = 1
+    while page <= 20:
+        d = net.get_json(f"https://{c['id']}/api/jobs?location=Poland&page={page}&limit=50")
+        jobs = d.get("jobs") or []
+        for j in jobs:
+            j = j.get("data") or {}
+            yield dict(title=j["title"], loc=f"{j.get('location_name') or ''} {j.get('city') or ''} {j.get('country') or ''} {j.get('location_type') or ''}",
+                       url=f"https://{c['id']}/jobs/{j.get('slug') or j.get('req_id')}", published=(j.get("posted_date") or "")[:10],
+                       desc=strip_html((j.get("description") or "") + " " + (j.get("responsibilities") or "")))
+        page += 1
+        if len(jobs) < 50 or (page - 1) * 50 >= d.get("totalCount", 0):
+            break
+
+
+def capgemini(c):
+    """Capgemini job-search API. id = country code, e.g. pl-pl."""
+    page = 1
+    while page <= 20:
+        d = net.get_json(f"https://cg-job-search-microservices.azurewebsites.net/api/job-search?country_code={c['id']}&size=100&page={page}")
+        jobs = d.get("data") or []
+        for j in jobs:
+            yield dict(title=j["title"], loc=f"{j.get('location') or ''} Poland", url=j.get("apply_job_url"),
+                       published=(j.get("indexed_at") or "")[:10], desc=strip_html(j.get("description") or ""))
+        page += 1
+        if len(jobs) < 100 or (page - 1) * 100 >= d.get("count", 0):
+            break
+
+
 def html_unescape(s):
     return strip_html(s.replace("<![CDATA[", "").replace("]]>", ""))
 
@@ -138,6 +241,7 @@ def html_unescape(s):
 PROVIDERS = {
     "greenhouse": greenhouse, "lever": lever, "workable": workable, "smartrecruiters": smartrecruiters,
     "ashby": ashby, "recruitee": recruitee, "teamtailor": teamtailor, "workday": workday, "personio": personio,
+    "oracle": oracle, "phenom": phenom, "jibe": jibe, "capgemini": capgemini,
 }
 
 
@@ -171,5 +275,9 @@ def fetch_description(job):
     if "jobPostingInfo" in d:  # workday
         info = d["jobPostingInfo"]
         return strip_html(info.get("jobDescription", "")) + "\n" + info.get("location", "") + " " + info.get("remoteType", "")
+    if "items" in d:  # oracle
+        it = (d.get("items") or [{}])[0]
+        return strip_html(" ".join(it.get(k) or "" for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr",
+                                                              "ExternalQualificationsStr", "CorporateDescriptionStr")))
     sections = (d.get("jobAd") or {}).get("sections") or {}  # smartrecruiters
     return strip_html(" ".join((s or {}).get("text", "") for s in sections.values()))
