@@ -366,3 +366,7 @@ jibe jobs.aon.com Aon
 capgemini pl-pl Capgemini
 phenom jobs.thermofisher.com/global/en Thermo Fisher Scientific
 phenom careers.marsh.com/eu/en Marsh McLennan
+ibm Poland IBM
+heineken PL Heineken
+eightfold jobs.ericsson.com/ericsson.com Ericsson
+comarch kariera.comarch.pl Comarch

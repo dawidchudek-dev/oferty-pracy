@@ -63,6 +63,9 @@
 - name: Citi
   ats: workday
   id: citi/wd5/2
+- name: Comarch
+  ats: comarch
+  id: kariera.comarch.pl
 - name: Datadog
   ats: greenhouse
   id: datadog
@@ -90,6 +93,9 @@
 - name: Equinix
   ats: workday
   id: equinix/wd1/External
+- name: Ericsson
+  ats: eightfold
+  id: jobs.ericsson.com/ericsson.com
 - name: Fiserv
   ats: workday
   id: fiserv/wd5/EXT
@@ -102,6 +108,9 @@
 - name: GSK
   ats: workday
   id: gsk/wd5/GSKCareers
+- name: Heineken
+  ats: heineken
+  id: PL
 - name: HelloFresh
   ats: greenhouse
   id: hellofresh
@@ -111,6 +120,9 @@
 - name: HPE
   ats: workday
   id: hpe/wd5/Jobsathpe
+- name: IBM
+  ats: ibm
+  id: Poland
 - name: ING
   ats: workday
   id: ing/wd3/ICSGBLCOR

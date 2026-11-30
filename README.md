@@ -9,7 +9,7 @@ Codziennie zbiera oferty z job boardów i stron karier firm, ocenia je pod Twój
 |---|---|
 | justjoin.it, rocketjobs.pl | strona wyników wyszukiwania + opis z JobPosting |
 | nofluffjobs.com | publiczne API wyszukiwania |
-| ~80 firm (Capgemini, Aon, Citi, ABB, JPMorgan, BNY, Nokia, Cisco, BBH, PwC, Motorola, Sabre, State Street, Rockwell, …) | publiczne API systemów ATS: Workday, Oracle HCM, Phenom, Jibe, Greenhouse, Lever, Workable, SmartRecruiters, Ashby, Recruitee, Teamtailor, Personio |
+| ~85 firm (Capgemini, Comarch, Heineken, IBM, Ericsson, Aon, Citi, ABB, JPMorgan, BNY, Nokia, Cisco, BBH, PwC, Motorola, Sabre, State Street, Rockwell, …) | publiczne API systemów ATS: Workday, Oracle HCM, Phenom, Jibe, Eightfold, własne strony (Comarch, Heineken, IBM), Greenhouse, Lever, Workable, SmartRecruiters, Ashby, Recruitee, Teamtailor, Personio |
 
 **Nie obsługiwane:** pracuj.pl i theprotocol.it blokują automaty (Cloudflare),
 a LinkedIn zabrania scrapowania w regulaminie.

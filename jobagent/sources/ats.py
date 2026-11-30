@@ -5,6 +5,7 @@ Each entry in companies.yaml is {name, ats, id}. For Workday the id is
 https://<tenant>.<wdN>.myworkdayjobs.com/<site>.
 Only offers located in Poland (or remote with Poland mentioned) are kept.
 """
+import json
 import re
 
 from .. import net
@@ -234,6 +235,81 @@ def capgemini(c):
             break
 
 
+def ibm(c):
+    """IBM careers search API (id: country name as IBM writes it, e.g. Poland)."""
+    src = ["_id", "title", "url", "description", "dcdate", "field_keyword_05", "field_keyword_08", "field_keyword_17"]
+    offset = 0
+    while offset < 500:
+        body = {"appId": "careers", "scopes": ["careers2"], "query": {"bool": {"must": []}},
+                "post_filter": {"term": {"field_keyword_05": c["id"]}}, "size": 50, "from": offset,
+                "lang": "zz", "localeSelector": {}, "sm": {"query": "", "lang": "zz"}, "_source": src}
+        d = net.post_json("https://www-api.ibm.com/search/api/v2", body)
+        hits = (d.get("hits") or {}).get("hits") or []
+        for h in hits:
+            j = h.get("_source") or {}
+            yield dict(title=j.get("title", ""), loc=f"{j.get('field_keyword_05', '')} {j.get('field_keyword_17', '')}",
+                       url=j.get("url"), published=(j.get("dcdate") or "")[:10], desc=strip_html(j.get("description") or ""))
+        offset += 50
+        if len(hits) < 50:
+            break
+
+
+def heineken(c):
+    """HEINEKEN careers site (Drupal). id = ISO country code, e.g. PL."""
+    base = "https://careers.theheinekencompany.com"
+    seen = set()
+    for page in range(30):
+        h = net.get_text(f"{base}/search/?q=&field_location_country_code_1%5B0%5D={c['id']}&page=0%2C0%2C{page}")
+        items = h.split('data-unique-id="HeinekenCareersJobItem"')[1:]
+        new = 0
+        for it in items:
+            m = re.search(r'<a href="(/job/[^"]+)"[^>]*>([^<]+)</a>', it)
+            if not m or m.group(1) in seen:
+                continue
+            seen.add(m.group(1))
+            new += 1
+            opco = re.search(r'class="op-co-name">([^<]*)<', it)
+            nation = re.search(r'class="nation">([^<]*)<', it)
+            func = re.search(r'class="job-description">\s*<p>([^<]*)<', it)
+            yield dict(title=strip_html(m.group(2)), loc=f"{nation.group(1) if nation else ''} Poland",
+                       url=base + m.group(1), published="", desc=f"{opco.group(1) if opco else ''} {func.group(1) if func else ''}",
+                       _detail="html:" + base + m.group(1))
+        if not new:
+            break
+
+
+def eightfold(c):
+    """Eightfold PCSX career sites. id = "<host>/<domain>", e.g. jobs.ericsson.com/ericsson.com."""
+    host, domain = c["id"].split("/", 1)
+    start = 0
+    while start < 500:
+        d = (net.get_json(f"https://{host}/api/pcsx/search?domain={domain}&query=&location=Poland&start={start}&num=10")
+             .get("data") or {})
+        pos = d.get("positions") or []
+        for j in pos:
+            yield dict(title=j.get("name", ""), loc=f"{' / '.join(j.get('locations') or [])} {j.get('workLocationOption') or ''}",
+                       url=f"https://{host}{j.get('positionUrl', '')}",
+                       published="", desc=f"{j.get('department') or ''} {' '.join(j.get('efcustomTextJobfuntionAdvancefilterpcs') or [])}",
+                       _detail=f"html:https://{host}{j.get('positionUrl', '')}")
+        start += 10
+        if len(pos) < 10 or start >= d.get("count", 0):
+            break
+
+
+def comarch(c):
+    """Comarch careers (kariera.comarch.pl). id = host."""
+    page, pages = 1, 1
+    while page <= min(pages, 30):
+        d = net.get_json(f"https://{c['id']}/praca/?pageAction=getOffers&page={page}")
+        pages = d.get("totalPages") or 1
+        for j in d.get("results") or []:
+            locs = " ".join((l.get("title") or l.get("name") or "") if isinstance(l, dict) else str(l)
+                            for l in j.get("locations") or [])
+            yield dict(title=j.get("title", ""), loc=f"{locs} Polska", url=f"https://{c['id']}{j.get('url_path', '')}",
+                       published=(j.get("date_publish") or "")[:10], desc=strip_html(j.get("body") or ""))
+        page += 1
+
+
 def html_unescape(s):
     return strip_html(s.replace("<![CDATA[", "").replace("]]>", ""))
 
@@ -242,6 +318,7 @@ PROVIDERS = {
     "greenhouse": greenhouse, "lever": lever, "workable": workable, "smartrecruiters": smartrecruiters,
     "ashby": ashby, "recruitee": recruitee, "teamtailor": teamtailor, "workday": workday, "personio": personio,
     "oracle": oracle, "phenom": phenom, "jibe": jibe, "capgemini": capgemini,
+    "ibm": ibm, "heineken": heineken, "eightfold": eightfold, "comarch": comarch,
 }
 
 
@@ -271,6 +348,18 @@ def fetch_description(job):
     url = job.get("_detail")
     if not url:
         return job.get("description", "")
+    if url.startswith("html:"):  # plain career page: keep the text of the main content
+        page = net.get_text(url[5:])
+        for block in re.findall(r'(?is)<script[^>]*application/ld\+json[^>]*>(.*?)</script>', page):
+            try:
+                ld = json.loads(block)
+            except ValueError:
+                continue
+            for item in ld if isinstance(ld, list) else [ld]:
+                if isinstance(item, dict) and item.get("@type") == "JobPosting" and item.get("description"):
+                    return strip_html(item["description"])[:20000]
+        page = re.sub(r"(?is)<(script|style|nav|header|footer)[^>]*>.*?</\1>", " ", page)
+        return strip_html(page)[:20000]
     d = net.get_json(url)
     if "jobPostingInfo" in d:  # workday
         info = d["jobPostingInfo"]
