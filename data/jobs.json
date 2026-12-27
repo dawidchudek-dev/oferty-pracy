@@ -106,7 +106,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "ashby:n8n:https://jobs.ashbyhq.com/n8n/01d9f6ac-4bc2-410d-aa2e-0bc7d471c210",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-11-30",
 "reasons": [
@@ -138,7 +138,7 @@
 "evidence": "",
 "first_seen": "2026-12-15",
 "id": "ashby:n8n:https://jobs.ashbyhq.com/n8n/663737d5-cd95-4608-b2ac-d83bbb8936f1",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-14",
 "reasons": [
@@ -1208,7 +1208,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "comarch:kariera.comarch.pl:https://kariera.comarch.pl/praca/it-project-manager-sektor-finansowy",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2025-10-28",
 "reasons": [
@@ -1240,7 +1240,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "comarch:kariera.comarch.pl:https://kariera.comarch.pl/praca/kierownik-projektu-it-e-invoicing-z-jezykiem-hiszpanskim-k-m-x",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-08-11",
 "reasons": [
@@ -1304,7 +1304,7 @@
 "evidence": "",
 "first_seen": "2026-12-19",
 "id": "comarch:kariera.comarch.pl:https://kariera.comarch.pl/praca/ma-hr-project-manager",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-12-18",
 "reasons": [
@@ -1336,7 +1336,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "comarch:kariera.comarch.pl:https://kariera.comarch.pl/praca/pmo-expert-digital-transformation-erp",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-05-21",
 "reasons": [
@@ -1369,7 +1369,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "comarch:kariera.comarch.pl:https://kariera.comarch.pl/praca/product-owner-2455",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-06-11",
 "reasons": [
@@ -1401,7 +1401,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "comarch:kariera.comarch.pl:https://kariera.comarch.pl/praca/product-owner-business-product-specialist-accounting-erp",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-10-29",
 "reasons": [
@@ -1433,7 +1433,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "comarch:kariera.comarch.pl:https://kariera.comarch.pl/praca/project-manager-business-banking",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-11-12",
 "reasons": [
@@ -1465,7 +1465,7 @@
 "evidence": "",
 "first_seen": "2026-12-15",
 "id": "comarch:kariera.comarch.pl:https://kariera.comarch.pl/praca/project-manager-transformation-office",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-12-14",
 "reasons": [
@@ -1497,7 +1497,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "comarch:kariera.comarch.pl:https://kariera.comarch.pl/praca/project-manager-z-jezykiem-niemieckim-k-m-x",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-06-18",
 "reasons": [
@@ -1530,7 +1530,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "comarch:kariera.comarch.pl:https://kariera.comarch.pl/praca/senior-it-project-manager-2506",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-07-23",
 "reasons": [
@@ -1594,7 +1594,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "comarch:kariera.comarch.pl:https://kariera.comarch.pl/praca/senior-project-manager-with-german",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-10-21",
 "reasons": [
@@ -1628,7 +1628,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "eightfold:jobs.ericsson.com/ericsson.com:https://jobs.ericsson.com/careers/job/563121777352985",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "",
 "reasons": [
@@ -1888,7 +1888,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "justjoin:003b6069-a954-401f-bde9-14a1ef96058a",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -1970,7 +1970,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:01c08eda-6643-4e8d-95d7-3b6ccd728733",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -2048,7 +2048,7 @@
 "evidence": "",
 "first_seen": "2026-12-05",
 "id": "justjoin:024b54f9-b0df-47ab-b66f-16ec5647eeb3",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -2085,7 +2085,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:028d72d4-b567-4504-94b5-46685d6ece5f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -2122,9 +2122,9 @@
 "evidence": "3 dni w tygodniu",
 "first_seen": "2026-12-22",
 "id": "justjoin:02ce9f0b-f99f-4296-b19d-59decf193cdc",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+28 rola: PMO",
 "+2 widełki",
@@ -2159,7 +2159,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:02ff7690-b484-4a51-a020-4d23545170e4",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -2360,7 +2360,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:074a64b0-e79f-45e1-a8a6-fbfcaeb10935",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -2551,7 +2551,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:094b1d4c-7722-4a4d-a38c-8ece69d9fa6f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -2594,7 +2594,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:0a0a5ffe-ec9e-4ce5-9cc9-554edcaee228",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -2635,9 +2635,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:0a6ca983-f825-4e32-b85e-496c47fb2265",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+40 rola: Transformacja Agile",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -2723,7 +2723,7 @@
 "evidence": "",
 "first_seen": "2026-12-10",
 "id": "justjoin:0c9617b9-7183-44c2-bc53-12511bd16c8f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -2761,9 +2761,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:0cc60200-10b4-4fda-a773-2157a3bb5618",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+17 lokalizacja: Zdalnie",
@@ -2848,7 +2848,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:0d5feaad-603c-49fa-9ceb-7895495824b0",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -2885,7 +2885,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:0d714442-ca41-41bb-b3f1-232550df6101",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -2963,7 +2963,7 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "justjoin:0fd582ea-5265-4922-afb1-47ec5a29e06e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -3084,7 +3084,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:10623910-caa6-4b16-9efd-9d6ae1dc4a83",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -3176,7 +3176,7 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "justjoin:10e7191e-831e-4085-922b-d2f8b43c85d8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -3221,7 +3221,7 @@
 "evidence": "",
 "first_seen": "2026-12-19",
 "id": "justjoin:1106309a-fdc1-4296-b848-c669a5682160",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -3262,7 +3262,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "justjoin:1130b31d-e861-48f5-93ba-7ab81eb76100",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-22",
 "reasons": [
@@ -3299,7 +3299,7 @@
 "evidence": "",
 "first_seen": "2026-12-10",
 "id": "justjoin:11fe5420-5f74-45de-bb33-18c70f8dfba5",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -3378,7 +3378,7 @@
 "evidence": "",
 "first_seen": "2026-12-04",
 "id": "justjoin:13090c08-3217-45dc-8c54-a962afb3f086",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-25",
 "reasons": [
@@ -3421,7 +3421,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:13108848-3c1d-41dc-8714-a8bfb718ae59",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -3536,7 +3536,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:147ad132-fd28-415f-81ad-3c9141632c8f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -3579,7 +3579,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:14eb1c54-6693-4b67-b068-ea24e24376c1",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -3626,7 +3626,7 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "justjoin:15160e94-644b-4140-9ef3-93743423c6dd",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -3747,7 +3747,7 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "justjoin:17797683-17d8-4dcb-b7c3-1a7e5dcd0d9c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-25",
 "reasons": [
@@ -3821,7 +3821,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:17f85138-833c-4f8e-b829-3693dc89e865",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -3910,7 +3910,7 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "justjoin:1901b730-6f42-458d-b0ac-52f00a6ef8b7",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -3953,7 +3953,7 @@
 "evidence": "",
 "first_seen": "2026-12-10",
 "id": "justjoin:1a5ddbe7-27f5-431e-974a-3eb7ddabbb77",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -3993,7 +3993,7 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "justjoin:1a676480-6b38-4a41-bdd1-eb4f72512563",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -4038,7 +4038,7 @@
 "evidence": "2 days per week",
 "first_seen": "2026-11-30",
 "id": "justjoin:1a95d4c6-c43a-4d59-905c-d1d16e11067c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -4080,9 +4080,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:1b195d40-997b-4a85-b3b1-25c25e0ddfd5",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-22",
+"published": "2026-12-26",
 "reasons": [
 "+34 rola: Trener / L&D",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -4200,7 +4200,7 @@
 "evidence": "",
 "first_seen": "2026-12-05",
 "id": "justjoin:1c68b7d9-7dc9-46bd-8f14-da4ae7c6d528",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -4273,7 +4273,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:1d90a11c-d9e9-4de8-9174-6b104932f662",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-25",
 "reasons": [
@@ -4316,7 +4316,7 @@
 "evidence": "1-2 dni w tygodniu",
 "first_seen": "2026-12-02",
 "id": "justjoin:1dbcc494-dabe-43b6-895c-3cdd02da2b02",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -4433,7 +4433,7 @@
 "evidence": "1-3 dni w tygodniu",
 "first_seen": "2026-11-27",
 "id": "justjoin:1ed6887d-9f44-4134-a16d-377bd0032160",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -4510,7 +4510,7 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "justjoin:1f352f81-8549-44df-82e8-53822df561bc",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-24",
 "reasons": [
@@ -4744,9 +4744,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:2272906d-0e56-4fea-ba06-774e9a179653",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-23",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Scrum Master",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -4782,9 +4782,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:22c07d68-6fb1-4522-8d44-262e640a03c0",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Scrum Master",
 "+17 lokalizacja: Zdalnie",
@@ -4823,7 +4823,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:239f768a-7adb-464a-b8dc-9cf581c8a685",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -4864,7 +4864,7 @@
 "evidence": "",
 "first_seen": "2026-12-19",
 "id": "justjoin:242e019c-72c8-4f97-a624-a6cc547ecf45",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-23",
 "reasons": [
@@ -4909,7 +4909,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:24882cff-628b-4de2-b065-bcc9e5168f3e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -5117,7 +5117,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:2850c7e3-2a3f-4fa5-bbef-efc0abc0a368",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -5157,7 +5157,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:291f52bb-9a67-4212-9c28-8229729f9c1f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -5194,9 +5194,9 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "justjoin:29ba07f6-f5f9-4040-b914-0eecf2244e2b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+28 rola: PMO",
 "+3 lokalizacja: Hybryda? – Gdańsk (sprawdź jak często biuro)",
@@ -5245,7 +5245,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:2a2919f5-2b93-42ef-b7d9-7677532040c8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -5320,7 +5320,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:2acdb364-10de-4f0d-a526-58aceb017c66",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -5361,7 +5361,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:2c16a340-53a5-44a9-8103-38557a02aa4b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-23",
 "reasons": [
@@ -5396,7 +5396,7 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "justjoin:2cc72699-2fbf-4352-bf20-30a5ed6c58e3",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -5438,7 +5438,7 @@
 "evidence": "3 dni w tygodniu",
 "first_seen": "2026-11-30",
 "id": "justjoin:2d3936c2-803e-4190-a9ff-3b4f02b8125f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -5477,7 +5477,7 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "justjoin:2d42a6db-08ac-4100-bd08-c20a68ea2b6c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -5554,7 +5554,7 @@
 "evidence": "",
 "first_seen": "2026-12-16",
 "id": "justjoin:2eb9977e-4ef0-4fbc-b706-640ef9694f3d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-25",
 "reasons": [
@@ -5720,7 +5720,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:30a1bd4d-cb4e-4a3f-af3c-78e390f009ec",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -5758,7 +5758,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "justjoin:329438e9-c8c8-4421-93f7-b99212e622cf",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -5804,9 +5804,9 @@
 "evidence": "3 days per week",
 "first_seen": "2026-11-30",
 "id": "justjoin:329ae860-032c-490f-a69a-9670eac163a2",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+8 widełki",
@@ -5922,9 +5922,9 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "justjoin:34078980-d517-47c0-a22d-143ec71a780e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -6048,7 +6048,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:35889431-1b75-4eef-8659-865508c11eac",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -6170,7 +6170,7 @@
 "evidence": "3 razy w tygodniu",
 "first_seen": "2026-11-30",
 "id": "justjoin:36c715e2-087e-4c64-8ebc-57d98edb4cdb",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -6206,9 +6206,9 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "justjoin:380ea927-595f-436f-9aac-417ec023e419",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+3 lokalizacja: Hybryda? – Wrocław (sprawdź jak często biuro)",
@@ -6283,7 +6283,7 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "justjoin:38222283-a934-4756-bbc8-60f7af5d6467",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -6326,7 +6326,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:38c7b33f-3e1e-478d-b3f2-a0342f1ff9e4",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -6400,7 +6400,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:39e3ec72-0a38-4fb7-ab06-79af15bb9465",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -6444,7 +6444,7 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "justjoin:3a51c321-9973-497e-8f87-ea03c8f14e79",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -6487,7 +6487,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "justjoin:3a5650b0-3bf9-451f-962d-ad74966d7d5e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -6531,7 +6531,7 @@
 "evidence": "",
 "first_seen": "2026-12-16",
 "id": "justjoin:3b3ff92d-948f-4a20-991a-e9d9287f257c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -6656,7 +6656,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "justjoin:3c8fa322-0eaa-46a1-9800-bcbe5c42eff5",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -6743,7 +6743,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:3e0ed5ca-0535-4049-90f3-69f74e589271",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -6895,9 +6895,9 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:3f95ee24-a865-41bf-9297-6f726c747b18",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+36 rola: Change Manager",
 "+17 lokalizacja: Zdalnie",
@@ -6933,7 +6933,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "justjoin:40050ceb-2849-4080-8dcc-ebf6d6ac5ac5",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -6969,7 +6969,7 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "justjoin:40074bb1-a448-4b6e-ba05-7d82cd4a0855",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -7052,9 +7052,9 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "justjoin:4074ef1e-12b3-409a-ad96-11648cca290c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+36 rola: Change Manager",
 "+3 lokalizacja: Hybryda? – Gdańsk (sprawdź jak często biuro)",
@@ -7096,7 +7096,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:40c80596-7e96-4be1-8c55-a4638d8da572",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -7175,7 +7175,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:41545f84-6849-405f-bb7e-5706fb46778d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -7218,7 +7218,7 @@
 "evidence": "",
 "first_seen": "2026-12-17",
 "id": "justjoin:41bf824c-2c3d-4342-8306-26d0dbc39182",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -7387,7 +7387,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:43e6744f-13ed-4c80-9039-4bbd41f41866",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-11-24",
 "reasons": [
@@ -7423,7 +7423,7 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "justjoin:44510fee-b16f-4169-acec-8757f51ebfe8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -7463,7 +7463,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:455dd1a1-6d1a-42f6-8999-a15bd5b7f36e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -7579,7 +7579,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:47670253-ae82-48a7-b4cd-c482b0277eb8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -7656,7 +7656,7 @@
 "evidence": "",
 "first_seen": "2026-12-10",
 "id": "justjoin:48d4e7e3-bcbf-4318-b20c-77ad4b4e3a6d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -7773,9 +7773,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:4a1c7c8d-ceb0-4741-aa65-7b954a2b6191",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Scrum Master",
 "+3 lokalizacja: Hybryda? – Białystok, Lublin, Warszawa, Łódź (sprawdź jak często biuro)",
@@ -7864,7 +7864,7 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "justjoin:4a9700ec-0789-499f-86ba-586fff5e725e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-22",
 "reasons": [
@@ -7935,7 +7935,7 @@
 "evidence": "",
 "first_seen": "2026-12-18",
 "id": "justjoin:4c6dd9fd-bb63-4761-9a83-03582f4597ba",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -7978,7 +7978,7 @@
 "evidence": "",
 "first_seen": "2026-12-18",
 "id": "justjoin:4cd5f6df-e92a-4062-a7c7-c9d584a92e54",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -8024,7 +8024,7 @@
 "evidence": "",
 "first_seen": "2026-12-15",
 "id": "justjoin:4de7883a-5a00-4bae-a74b-84bf15b0b83b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -8064,9 +8064,9 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "justjoin:4ebf1152-e2ae-47da-bb7e-db1fec32d779",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+36 rola: Change Manager",
 "+3 lokalizacja: Hybryda? – Gdańsk, Gdynia, Rumia, Sopot (sprawdź jak często biuro)",
@@ -8101,7 +8101,7 @@
 "evidence": "4 days per week",
 "first_seen": "2026-11-27",
 "id": "justjoin:4f5d7c5a-3241-4e87-a0fb-90725863e9b1",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -8137,7 +8137,7 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "justjoin:4fa74749-655c-4d74-bf22-c7ba6cbdbeff",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -8170,9 +8170,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:4fceed68-67fa-439f-a3d6-ad97a7d14e52",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+20 lokalizacja: Kraków – hybryda",
@@ -8298,7 +8298,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:5076a5f5-bc65-41e3-9808-d40d024a2955",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-23",
 "reasons": [
@@ -8378,7 +8378,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "justjoin:51c3fae8-e205-45ec-a20b-856add8cc01e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -8416,7 +8416,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:51df6c36-afdd-4319-9096-b1ef61de1adb",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -8537,7 +8537,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:541394bf-f01a-4837-bc7f-7452a10c9078",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -8577,7 +8577,7 @@
 "evidence": "3 days per week",
 "first_seen": "2026-11-27",
 "id": "justjoin:545a978f-dc5c-4777-82c5-336ed7d016fb",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -8775,7 +8775,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:59146137-e8f0-4f4e-bfbf-4a1a166a1b22",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -8909,9 +8909,9 @@
 "evidence": "",
 "first_seen": "2026-12-16",
 "id": "justjoin:5a8bc3ac-e283-49db-a390-c316882f41a9",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-25",
+"published": "2026-12-26",
 "reasons": [
 "+32 rola: Transformacja",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -9065,7 +9065,7 @@
 "evidence": "3 days per week",
 "first_seen": "2026-12-03",
 "id": "justjoin:5fbc2f31-e071-4af7-823c-1743ee476939",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -9106,7 +9106,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:60d8a8a9-698e-4812-a984-3baa1b002b36",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -9152,7 +9152,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:616380d7-e04d-4d68-a6ff-e13c5f2a8d39",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -9302,7 +9302,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:62eb2939-cb51-41f1-acd0-cddd2c62d133",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -9383,7 +9383,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:63ada2dc-808e-4511-b8f2-c739dcaa5e60",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -9409,6 +9409,47 @@
 "url": "https://justjoin.it/job-offer/nesc-it-data-pmo-coordinator-poznan-pm-12267e30",
 "where": "Zdalnie"
 },
+"justjoin:63d02052-6704-4930-8ec0-6d6c2a7048f6": {
+"agency": "",
+"agency_why": "",
+"cities": [
+"Warszawa"
+],
+"company": "JobNonStop",
+"description": "Digital & IT Transformation Project Manager\n Warszawa / Hybryda\n Obowiązki\n Prowadzenie projektów Digital & IT Transformation od inicjacji do zakończenia.\n Zarządzanie projektami związanymi z migracją, transferem i wdrażaniem aplikacji oraz systemów IT.\n Koordynowanie zespołów IT, biznesowych, infrastrukturalnych oraz zewnętrznych dostawców.\n Planowanie harmonogramu, zakresu, budżetu, zasobów i zależności projektowych.\n Identyfikowanie i zarządzanie ryzykiem oraz zależnościami technologicznymi.\n Współpraca z Application Owners, IT Architecture, Infrastructure, Security, Data oraz Business Stakeholders.\n Prowadzenie statusów projektowych i raportowanie do managementu.\n Koordynowanie projektów związanych z modernizacją, integracją lub wygaszaniem legacy systems.\n Wspieranie organizacji w automatyzacji i cyfryzacji procesów.\n Wymagania\n 3–5 lat doświadczenia w zarządzaniu projektami IT / Digital Transformation.\n Doświadczenia w prowadzeniu złożonych projektów technologicznych, najlepiej obejmujących wiele zespołów.\n Praktycznej znajomości projektów związanych z migracją aplikacji, transferem systemów, integracją lub transformacją środowiska IT.\n Znajomości metodyk Agile, Scrum, Waterfall lub podejścia hybrydowego.\n Doświadczenia we współpracy z zespołami technicznymi i biznesowymi.\n Bardzo dobrej znajomości języka angielskiego – min. B2/C1.\n Umiejętności zarządzania harmonogramem, budżetem, ryzykiem i interesariuszami.\n Mile widziane:\n Doświadczenie w branży telekomunikacyjnej, IT lub infrastruktury technologicznej.\n Doświadczenie w projektach związanych z Cloud, Data, AI lub Enterprise Architecture.\n Doświadczenie w projektach międzynarodowych.\n Znajomość narzędzi Jira, Confluence, MS Project, Azure DevOps.\n Certyfikaty PMP, PRINCE2, AgilePM, Scrum Master lub podobne.",
+"evidence": "",
+"first_seen": "2026-12-27",
+"id": "justjoin:63d02052-6704-4930-8ec0-6d6c2a7048f6",
+"last_seen": "2026-12-27",
+"mode": "hybrid",
+"published": "2026-12-25",
+"reasons": [
+"+15 rola: Project Manager",
+"+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
+"+8 widełki",
+"+19 zgodność z CV: transformation, zaleznosci, scrum, stakeholder, raportow, jira, azure devops, angielsk"
+],
+"role": "Project Manager",
+"salary_max": 25200,
+"salary_min": 18480,
+"salary_text": "18.5k–25.2k PLN/mies. (B2B)",
+"score": 45,
+"seniority": "mid",
+"skills": [
+"Jira",
+"Confluence",
+"Agile",
+"Zarządzanie projektami IT",
+"Zarządzanie Projektami",
+"Scrum",
+"Zarządzanie produktem"
+],
+"source": "justjoin",
+"status": "check",
+"title": "IT Project Manager",
+"url": "https://justjoin.it/job-offer/jobnonstop-it-project-manager-warszawa-pm",
+"where": "Hybryda? – Warszawa (sprawdź jak często biuro)"
+},
 "justjoin:6552d2fe-c3d1-4e1d-a95a-44d1c4bcb486": {
 "agency": "intermediary",
 "agency_why": "pośrednik / body leasing (nazwa firmy)",
@@ -9420,7 +9461,7 @@
 "evidence": "",
 "first_seen": "2026-12-19",
 "id": "justjoin:6552d2fe-c3d1-4e1d-a95a-44d1c4bcb486",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -9468,9 +9509,9 @@
 "evidence": "3 days per week",
 "first_seen": "2026-11-27",
 "id": "justjoin:65f5eee0-dd1f-47fe-86f6-e1eb768fda1a",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+8 widełki",
@@ -9542,7 +9583,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:666dc99c-4f83-412c-b4e1-609d85d4db66",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -9624,7 +9665,7 @@
 "evidence": "3 days per week",
 "first_seen": "2026-11-30",
 "id": "justjoin:678312f9-3ebf-41e9-9a20-dd441b5ab2b6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -9663,9 +9704,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:679a95ac-6aa6-440c-a259-9b122b91f346",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-24",
+"published": "2026-12-26",
 "reasons": [
 "+36 rola: Change Manager",
 "+20 lokalizacja: Kraków / zdalnie",
@@ -9700,7 +9741,7 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "justjoin:67e9f453-32d6-4dd6-ac6b-f61f4d6c8c33",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -9817,7 +9858,7 @@
 "evidence": "",
 "first_seen": "2026-12-18",
 "id": "justjoin:69e06e97-11a4-4d3f-a4e6-32e1e9e4c8b6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -9865,7 +9906,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:69e35931-ad7a-4826-a849-edd5bebb4055",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-15",
 "reasons": [
@@ -9908,9 +9949,9 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "justjoin:6a090ea3-ab74-44a7-8313-9a5c89988fed",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Scrum Master",
 "+20 lokalizacja: Kraków / zdalnie",
@@ -9997,7 +10038,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "justjoin:6b2e7600-6586-4798-96d2-02727c49bf0b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -10077,7 +10118,7 @@
 "evidence": "",
 "first_seen": "2026-12-10",
 "id": "justjoin:6bf4cf46-d772-4c26-a851-d399ed36f0d7",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -10112,7 +10153,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "justjoin:6c40514e-9085-4e80-82a5-709943d85d78",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -10150,7 +10191,7 @@
 "evidence": "2 razy w tygodniu",
 "first_seen": "2026-12-04",
 "id": "justjoin:6cc0b4fb-85b2-4786-a60b-f8b4c57f9b87",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -10226,7 +10267,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:6cfaa045-edb0-4382-89b8-19fdc0e3837d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -10264,7 +10305,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:6d5fa7cd-147a-4418-ae81-0f460ec369b6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -10300,9 +10341,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:6e68561d-03db-427c-a7fc-a265092c71c1",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+20 lokalizacja: Kraków – hybryda",
@@ -10379,7 +10420,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:6f514c95-57dd-4fe7-9da7-1a551da6b56e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -10415,7 +10456,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:6f5de0e8-0375-4504-9eee-35d76c814ae2",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -10454,7 +10495,7 @@
 "evidence": "3 days a week",
 "first_seen": "2026-12-23",
 "id": "justjoin:6f96eb2f-0667-430e-b8ef-a78285dcb533",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -10537,7 +10578,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:71e3ecb7-f002-44e5-8b7d-df6f2375736b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -10660,9 +10701,9 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:722b72bc-d152-4622-b36b-789702c07a93",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-22",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+17 lokalizacja: Zdalnie",
@@ -10698,7 +10739,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:73474c5e-6bf3-4c85-86b6-d8e6ece496a7",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -10784,7 +10825,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:7663b644-420d-4db2-9b02-de7f9c13001e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -10822,7 +10863,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:76ba942b-169e-4b4a-955c-4a36584fa260",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -10895,7 +10936,7 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "justjoin:7832f886-0388-409d-92dc-b1f3dc8c46dd",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -10937,9 +10978,9 @@
 "evidence": "",
 "first_seen": "2026-12-17",
 "id": "justjoin:78a0cff2-a0dd-4c47-ad18-97ca4911ae8a",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "-25 rola techniczna",
@@ -11018,7 +11059,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:79c2bca0-74f3-4030-89ae-e3bb34c3d031",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -11102,9 +11143,9 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "justjoin:7cca8353-694a-4744-9f83-728539e7bb73",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+28 rola: PMO",
 "+20 lokalizacja: Kraków – hybryda",
@@ -11151,7 +11192,7 @@
 "evidence": "2 dni w tygodniu",
 "first_seen": "2026-12-23",
 "id": "justjoin:7de37d60-b978-476d-9068-01060803c618",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -11228,9 +11269,9 @@
 "evidence": "3 days a week",
 "first_seen": "2026-11-27",
 "id": "justjoin:7f387bb9-f9fe-41dc-8f4e-bd8548fbbfe4",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Scrum Master",
 "+2 widełki",
@@ -11351,7 +11392,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:80717029-142c-4da6-99f8-5d1bd3d545ff",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -11431,7 +11472,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:8104feac-0acf-4001-9526-09dbe8ef5e1d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -11516,7 +11557,7 @@
 "evidence": "",
 "first_seen": "2026-12-18",
 "id": "justjoin:816ed8dd-6239-4fea-a3e9-7be5c03c293c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -11553,7 +11594,7 @@
 "evidence": "1-2 dni w tygodniu",
 "first_seen": "2026-12-02",
 "id": "justjoin:82b2c0fd-5d74-418c-a5af-6f39edb74079",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -11589,7 +11630,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:8399776c-308b-4678-9db2-adcbe1e4dea1",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -11627,7 +11668,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:84b13ad7-9fac-4d2c-a690-7c89a86ac0e5",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -11671,9 +11712,9 @@
 "evidence": "",
 "first_seen": "2026-12-15",
 "id": "justjoin:84b72c40-f5e7-4c89-92c8-919dd7a76517",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
-"published": "2026-12-25",
+"published": "2026-12-26",
 "reasons": [
 "+32 rola: Transformacja",
 "+16 zgodność z CV: transformation, okr, portfolio, zarzadzania zmian, interesariusz, angielsk",
@@ -11712,7 +11753,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:84d00cde-6c37-45c9-b32d-d489cae27e61",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -11753,7 +11794,7 @@
 "evidence": "",
 "first_seen": "2026-12-14",
 "id": "justjoin:85601eb6-9406-460d-a598-6c53bae0c470",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -11792,7 +11833,7 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "justjoin:86128cac-7c14-47c7-be0c-bd37f24ab9ac",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -11831,7 +11872,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "justjoin:86256e53-d5a0-4cef-b1bb-8220fff5e109",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -11990,7 +12031,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:87413b4b-22b0-4cf9-bd23-4587ebe0e136",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -12110,9 +12151,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:88e57ecf-507e-4865-9c7f-651846a082b0",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-22",
+"published": "2026-12-26",
 "reasons": [
 "+40 rola: Agile Coach",
 "+20 lokalizacja: Kraków – hybryda",
@@ -12146,7 +12187,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:89b5ceaf-0b37-4625-b85c-61b4dcf15bb9",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -12189,9 +12230,9 @@
 "evidence": "",
 "first_seen": "2026-12-17",
 "id": "justjoin:8abc6a12-4fa5-45f6-9e7e-5f0bd19354d1",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+12 rola: Product Owner",
 "+3 lokalizacja: Hybryda? – Wrocław (sprawdź jak często biuro)",
@@ -12278,7 +12319,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:8bd0de75-9384-48cd-b630-e04f30feb269",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -12317,7 +12358,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:8c8700c3-b0c1-455e-a019-a9b45a1f4d3a",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -12362,7 +12403,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "justjoin:8cf45248-4702-4457-86f3-2df48f59728c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -12406,7 +12447,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "justjoin:8d209813-26c1-41c3-a8b6-eee69eedad2b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -12445,7 +12486,7 @@
 "evidence": "",
 "first_seen": "2026-12-18",
 "id": "justjoin:8d3c05a1-0155-4e79-be51-1ecbfbe6f6cf",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -12569,7 +12610,7 @@
 "evidence": "3 dni w tygodniu",
 "first_seen": "2026-11-30",
 "id": "justjoin:8dee7de1-43fe-48c0-93b0-1495b93238ed",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -12650,7 +12691,7 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "justjoin:8e41f2a8-dfe4-4616-8522-3c11f52333e5",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -12694,9 +12735,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:8f364e06-af87-4bed-9ff7-29fd1764abd2",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -12733,7 +12774,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:8fe293c7-d7bd-4b1a-b489-e696b267ca45",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-22",
 "reasons": [
@@ -12776,7 +12817,7 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "justjoin:901e8a2e-b0f1-4399-9ef0-79a9b36ea65f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -12857,9 +12898,9 @@
 "evidence": "internetowej etutor.  prace w systemie zdalnym – raz w miesiacy praca z biura w warszawie. 💻  atrakcyjna oferte p",
 "first_seen": "2026-12-11",
 "id": "justjoin:90c344f3-1ed2-45d1-bb02-0196c9d392b7",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-22",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+14 lokalizacja: Rzadko w biurze – Warszawa",
@@ -12936,7 +12977,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:91e843e9-294e-47ec-87f1-b911087dfa16",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -13056,9 +13097,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:92b31deb-7943-4724-96ff-1f216acfc723",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+26 rola: OKR / Portfolio",
 "-25 rola techniczna",
@@ -13100,7 +13141,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:9355518b-da91-4342-bb72-f4d1dc6dccfa",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-25",
 "reasons": [
@@ -13143,7 +13184,7 @@
 "evidence": "2 days a week",
 "first_seen": "2026-11-27",
 "id": "justjoin:93cfeebd-012b-4169-92e9-e2ca3c64792f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -13184,7 +13225,7 @@
 "evidence": "",
 "first_seen": "2026-12-16",
 "id": "justjoin:93e678ea-41df-4c07-b0e7-b6aa21025f4b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -13222,7 +13263,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:9410e4bf-9224-4d3d-8fb9-1f1615106f23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -13257,9 +13298,9 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:94bf1572-8fa7-4a98-bfd4-4f9d814c7650",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+28 rola: PMO",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -13296,7 +13337,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:960a7c68-c3f6-4e6f-9d9b-c0936e89e7a9",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -13343,7 +13384,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:964f35ae-6e35-4641-bf2d-094cb4a388a0",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -13472,7 +13513,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:979ecd4f-e050-4fe5-8880-ee0b95af85a9",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -13584,9 +13625,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:9881776a-f116-4917-8000-14226c6d696a",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-23",
+"published": "2026-12-26",
 "reasons": [
 "+32 rola: Transformacja",
 "-15 transformacja/zmiana techniczna lub domenowa",
@@ -13621,7 +13662,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:989af66d-b72e-4ff9-ab5d-9223b25cd984",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -13785,7 +13826,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:99cc0d18-c5d8-4a45-ac18-e9e5fa784e3a",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -13859,7 +13900,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:9aaf33b7-965a-47ae-bb22-9d430ca6af92",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -13906,7 +13947,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "justjoin:9acf1871-3544-4d9b-93a8-5fa69cda0db6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -13946,7 +13987,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:9ca9a7d4-4976-4aab-8747-0ee83c75bbbe",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -13987,7 +14028,7 @@
 "evidence": "3 days a week",
 "first_seen": "2026-12-05",
 "id": "justjoin:9cb53471-df93-4dd8-8e54-d815e465bb08",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -14024,7 +14065,7 @@
 "evidence": "1-2 razy w tygodniu",
 "first_seen": "2026-12-23",
 "id": "justjoin:9cf7585c-74b0-461b-a3f5-c88776057ef3",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -14108,7 +14149,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:9df8cb44-b7b4-4495-9915-8575792e1c5e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-22",
 "reasons": [
@@ -14151,7 +14192,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:9e1cb208-24d0-4dca-9b02-18ebdcb1d38e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -14224,9 +14265,9 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "justjoin:9fb66562-2b02-4d7c-b31b-99a5d2d2b3c9",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-23",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Scrum Master",
 "+17 lokalizacja: Zdalnie",
@@ -14341,9 +14382,9 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:a2021772-8abb-4c38-a487-63c03f02ca03",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+3 lokalizacja: Hybryda? – Gdańsk, Warszawa (sprawdź jak często biuro)",
@@ -14378,7 +14419,7 @@
 "evidence": "",
 "first_seen": "2026-12-18",
 "id": "justjoin:a312dc7f-576e-4c52-86b0-70d373df9377",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -14421,7 +14462,7 @@
 "evidence": "",
 "first_seen": "2026-12-05",
 "id": "justjoin:a330df6d-eb90-46ae-9cad-e205e725a48a",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -14535,7 +14576,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:a4e4ca5d-7192-42e3-91be-95d3b89d60dc",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -14616,7 +14657,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:a730406c-53d7-4649-b10a-c06640f9b130",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-23",
 "reasons": [
@@ -14701,7 +14742,7 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "justjoin:a8e7546f-3696-4bdc-a08e-dc209534d1d4",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -14745,9 +14786,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:aab7c188-9986-41fd-a189-ee9306ff4608",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Scrum Master",
 "+17 lokalizacja: Zdalnie",
@@ -14784,7 +14825,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:abc81bfc-5df1-4cbb-9f4a-ec17a08b27f4",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -14861,7 +14902,7 @@
 "evidence": "3 days per week",
 "first_seen": "2026-11-30",
 "id": "justjoin:ad0efb2c-2711-4200-9311-f9193be9dfba",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -14937,7 +14978,7 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "justjoin:af2cba3a-efaf-4166-a511-3fd18e7f8279",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -14980,7 +15021,7 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "justjoin:afa5cb8a-5627-4fd9-bfd6-6fc7ffdf2212",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -15018,9 +15059,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:b0083e5a-6eda-40f3-a190-6498d8229001",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-23",
+"published": "2026-12-26",
 "reasons": [
 "+40 rola: Transformacja Agile",
 "+20 lokalizacja: Kraków – hybryda",
@@ -15052,7 +15093,7 @@
 "evidence": "3 dni w tygodniu",
 "first_seen": "2026-11-27",
 "id": "justjoin:b13a05ec-1066-4120-8599-02974db28195",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -15092,7 +15133,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:b16440bb-f67b-41af-a91b-448da0008fdf",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -15167,7 +15208,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:b23b6d30-6516-41fe-b206-ce93c93e0afb",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-23",
 "reasons": [
@@ -15206,7 +15247,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "justjoin:b26c1608-9a3b-4c1d-8c73-4d272c033121",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -15245,7 +15286,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:b2fcbc6d-103d-4c34-87e5-dd68cc934477",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -15326,7 +15367,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:b59f502b-486c-4587-8e14-1fa4cf94d54a",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -15451,7 +15492,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:b664f0b5-84ae-494a-9bbc-8f7cc85f218b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -15492,7 +15533,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:b69bc974-1a0b-472b-9b02-e36cd948bef9",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -15626,7 +15667,7 @@
 "evidence": "nowledge transfer. w kolejnych miesiacach mozliwe sporadyczne wizyty we francji.   oferowane wynagrodzenie  wynagrodz",
 "first_seen": "2026-12-23",
 "id": "justjoin:b70e002a-00f1-4d6c-a4ad-80ec09eb0a53",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -15804,7 +15845,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "justjoin:b8f7f30b-1cdb-4a74-90bb-d3da532a475e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -15848,7 +15889,7 @@
 "evidence": "enia organizacyjne.  📍 lokalizacja: 100% zdalnie (okazjonalnie warsztaty on-site)  🧑‍💻 zakres wspolpracy  1. transformacja ai-nati",
 "first_seen": "2026-11-27",
 "id": "justjoin:b91f7d84-7052-4cdb-86ba-798ba8aa6104",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -15886,7 +15927,7 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "justjoin:b96566ec-a320-4473-9585-f3f24a09dfad",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -15968,7 +16009,7 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "justjoin:bab0660f-2cad-4ed1-bd03-f5df67f0061c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -16050,7 +16091,7 @@
 "evidence": "2 dni w tygodniu",
 "first_seen": "2026-12-15",
 "id": "justjoin:bb1e6c5a-eef3-40e7-94ce-7e80bdf67e0b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -16096,7 +16137,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "justjoin:bbcecdfd-02bc-4094-90d8-f40adccd5667",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -16180,9 +16221,9 @@
 "evidence": "",
 "first_seen": "2026-12-15",
 "id": "justjoin:bec389c1-a6e5-4338-a80d-8b3f41dc1220",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-22",
+"published": "2026-12-26",
 "reasons": [
 "+12 rola: Product Owner",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -16221,9 +16262,9 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "justjoin:bf47fc88-baec-4d12-baca-f2a35ccfc625",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+28 rola: PMO",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -16260,7 +16301,7 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "justjoin:bf901cdd-5fd2-4a67-9496-8b36d76dfd3e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -16306,7 +16347,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:bf98f2ec-b12a-4af1-9de9-a9e7e9353343",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -16343,7 +16384,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:c03ff943-88c7-48f3-8e80-d26c7782002e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -16386,7 +16427,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:c1073119-dfd0-434e-b26a-fc4cfb61aa01",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -16428,7 +16469,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:c3dac02b-7021-4e56-8add-38a45268a06a",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -16472,9 +16513,9 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "justjoin:c491dfe5-16cb-4712-9f08-c3c02443acd8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-23",
+"published": "2026-12-26",
 "reasons": [
 "+36 rola: Change Manager",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -16545,9 +16586,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:c6365d2f-b8da-4f56-8716-0ff82c6d9473",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+36 rola: Change Manager",
 "+17 lokalizacja: Zdalnie",
@@ -16583,7 +16624,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:c7b3cb0c-0a4f-4ec0-ae21-fb8f4c4bcbf7",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -16662,9 +16703,9 @@
 "evidence": "3 days a week",
 "first_seen": "2026-11-27",
 "id": "justjoin:c8ba243f-8c44-41b0-aea7-7a85b808e994",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Scrum Master",
 "+5 widełki",
@@ -16782,7 +16823,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "justjoin:ca2269e7-ef56-4bdb-a099-c5433b4632bf",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -16983,7 +17024,7 @@
 "evidence": "",
 "first_seen": "2026-12-25",
 "id": "justjoin:cd4084b2-8f8e-47b9-9ca4-a28ca9db586f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -17060,9 +17101,9 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:d02359f4-b5c4-41f3-ae2c-eda490d90ffe",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-24",
+"published": "2026-12-26",
 "reasons": [
 "+34 rola: PMO Manager / Lead",
 "+3 lokalizacja: Hybryda? – Gdynia (sprawdź jak często biuro)",
@@ -17095,7 +17136,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:d0d753e0-047d-4c9a-8440-34478f7d1d7d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -17134,7 +17175,7 @@
 "evidence": "",
 "first_seen": "2026-12-11",
 "id": "justjoin:d0e8474c-9257-4798-afcb-2d501b86f08b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -17169,7 +17210,7 @@
 "evidence": "",
 "first_seen": "2026-12-18",
 "id": "justjoin:d157bce6-0585-4121-a96b-968a588aaa2e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -17207,9 +17248,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:d2681e5b-cfc3-44e5-88f5-b3a5f5a3a47d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+36 rola: Change Manager",
 "+17 lokalizacja: Zdalnie",
@@ -17246,7 +17287,7 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "justjoin:d339e023-8763-48ff-8b0c-07095d909a62",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -17289,7 +17330,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:d3d81f93-4e19-4e0c-8cc7-f40e64db022d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -17328,9 +17369,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:d3e949e7-070a-4e37-961c-98a35281c635",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
-"published": "2026-12-22",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+31 zgodność z CV: safe, art, transformation, dependenc, adoption, stakeholder, community, continuous improvement, onboarding, governance, english"
@@ -17363,7 +17404,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:d49d2db1-ce6f-4438-94d9-b3f586224454",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -17402,7 +17443,7 @@
 "evidence": "3 days per week",
 "first_seen": "2026-11-30",
 "id": "justjoin:d4ae8cca-16a6-48aa-b57f-c042cf2f7f21",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -17476,9 +17517,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:d61a05c7-af47-4a37-abf8-81613631746f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-22",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Scrum Master",
 "+17 lokalizacja: Zdalnie",
@@ -17511,7 +17552,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:d6a6e2e5-fa5f-4a59-95ed-db6cb9779463",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -17553,9 +17594,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:d6ad0f5f-1823-4853-bf65-24dd2d8b6731",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+14 zgodność z CV: transformation, dependenc, adoption, stakeholder, governance",
@@ -17878,9 +17919,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:daf8df73-8fed-4da5-bf6c-b76f80c8749f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+11 zgodność z CV: transformation, dependenc, stakeholder, governance",
@@ -17960,7 +18001,7 @@
 "evidence": "",
 "first_seen": "2026-11-29",
 "id": "justjoin:db53a2c2-bc37-479b-8002-828baebef0b6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -18039,9 +18080,9 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "justjoin:dcd9615e-3d2b-4b3d-a035-9f90aaf0bbf6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+3 lokalizacja: Hybryda? – Wrocław (sprawdź jak często biuro)",
@@ -18286,7 +18327,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:df2591eb-0d08-49c6-adec-4d3f3b2b404f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -18367,7 +18408,7 @@
 "evidence": "",
 "first_seen": "2026-12-19",
 "id": "justjoin:df9bfa6d-6eed-491a-ad21-f13d5e559e00",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -18407,7 +18448,7 @@
 "evidence": "3 days per week",
 "first_seen": "2026-11-30",
 "id": "justjoin:e011764b-0aab-41a0-ad12-75db08ab5d7b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -18484,7 +18525,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:e107dba4-ab20-48d7-b4a1-65f6ef2a54e2",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -18531,7 +18572,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:e15ab437-8b11-4a82-9c4d-27e7ea13ea76",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -18571,7 +18612,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:e17d4158-e143-442b-9a65-2a2ef2309175",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -18610,9 +18651,9 @@
 "evidence": "",
 "first_seen": "2026-12-17",
 "id": "justjoin:e1d21cd2-b2c7-4555-a319-6d805cc7cee0",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+3 lokalizacja: Hybryda? – Gdańsk, Warszawa (sprawdź jak często biuro)",
@@ -18646,7 +18687,7 @@
 "evidence": "2 days/week",
 "first_seen": "2026-11-27",
 "id": "justjoin:e1d78ed0-2c30-4de9-b55f-66945a6b9d9e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -18691,7 +18732,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:e252f082-e6e2-4585-911a-806de6aff671",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-25",
 "reasons": [
@@ -18773,7 +18814,7 @@
 "evidence": "",
 "first_seen": "2026-12-16",
 "id": "justjoin:e35784c2-1b93-4be4-8714-e4cda287603c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -18811,7 +18852,7 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "justjoin:e4d237ec-d589-483c-bd4c-576f97028dd2",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -18854,7 +18895,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:e56db6d6-d986-4a75-9553-2674a453c426",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -19027,7 +19068,7 @@
 "evidence": "",
 "first_seen": "2026-11-29",
 "id": "justjoin:e72d0ca4-94af-4b7e-95c2-e70848536015",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -19143,9 +19184,9 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "justjoin:e86c695c-7a41-4eac-9642-c15f7e86de18",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+17 lokalizacja: Zdalnie",
@@ -19182,7 +19223,7 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "justjoin:e86d9658-22b9-4f20-aacb-78699f842d74",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -19222,7 +19263,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:ea104f41-a66e-4f5c-bd4c-a4b1467015d8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -19260,7 +19301,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:eadb7591-3f60-42c0-a3ca-60acc9c11688",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -19305,9 +19346,9 @@
 "evidence": "3 days per week",
 "first_seen": "2026-11-30",
 "id": "justjoin:eb7583dc-8bed-4080-9975-72baa3cef5e2",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+28 rola: PMO",
 "widełki poniżej 15000",
@@ -19341,9 +19382,9 @@
 "evidence": "2 dni w tygodniu",
 "first_seen": "2026-12-23",
 "id": "justjoin:ebb34f6e-bdc4-4f88-b207-2f1466904fa0",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-22",
+"published": "2026-12-26",
 "reasons": [
 "+28 rola: PMO",
 "+18 zgodność z CV: szkolen, warsztat, zaleznosci, pmo, raportow, jira"
@@ -19376,7 +19417,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:ec46d7f8-f431-4a21-baf1-9efb0afd7b3c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -19421,7 +19462,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:ec5df951-b652-4f78-95ae-da5cb3b3217c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -19535,7 +19576,7 @@
 "evidence": "",
 "first_seen": "2026-11-29",
 "id": "justjoin:ed65b78a-3fbd-4828-a338-8450c2d66e46",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -19575,9 +19616,9 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:ee39c1e9-12c3-4118-b011-63c0053055d4",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-22",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -19703,9 +19744,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:f0490ae5-8dea-4aab-980c-030d17d08d5d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+18 zgodność z CV: transformation, training, dependenc, change management, stakeholder, governance",
@@ -19780,7 +19821,7 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "justjoin:f0f9eac2-41c7-434d-bed9-52e6a776e2ac",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-23",
 "reasons": [
@@ -19895,9 +19936,9 @@
 "evidence": "",
 "first_seen": "2026-12-17",
 "id": "justjoin:f233ec38-8704-49f6-b48b-64d64932d88d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Agile Consultant",
 "+20 lokalizacja: Kraków / zdalnie",
@@ -19931,7 +19972,7 @@
 "evidence": "",
 "first_seen": "2026-12-04",
 "id": "justjoin:f2bc061d-524b-4743-b1e2-8f8353d3f489",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -20016,9 +20057,9 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:f3439f28-1aff-4315-a409-97b419ce1fa3",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-23",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+17 lokalizacja: Zdalnie",
@@ -20053,7 +20094,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "justjoin:f3616acb-2f27-439a-8baf-8ed9d64a0600",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -20088,7 +20129,7 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "justjoin:f4449ccf-360c-426a-a4fa-4ab0a6c1bf70",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -20128,7 +20169,7 @@
 "evidence": "",
 "first_seen": "2026-12-15",
 "id": "justjoin:f4fa24b2-637f-4a3f-896d-ba148a0aaa8c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -20213,7 +20254,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:f53d97e9-3a8b-4493-8e05-e96231b8b857",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -20250,7 +20291,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:f73c1b98-46fd-41a7-b270-4d333c9f98da",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -20334,7 +20375,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:f95aa567-9b28-4572-8d00-aacffedd6e1e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -20460,9 +20501,9 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "justjoin:fb41215c-2e38-424d-9faf-66a01c8ca763",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+28 rola: PMO",
 "+3 lokalizacja: Hybryda? – Gdańsk (sprawdź jak często biuro)",
@@ -20509,7 +20550,7 @@
 "evidence": "",
 "first_seen": "2026-12-04",
 "id": "justjoin:fc3b17d0-6376-4df0-bf57-3a8de7261ab2",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -20591,7 +20632,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:fe99989b-e90c-4b97-babf-260cea1663da",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -20720,7 +20761,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "justjoin:ff042324-a682-4f19-95ed-7975961991d6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -20762,9 +20803,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "justjoin:ff10e88e-db5b-48cf-9136-a7dd8854edbf",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: RTE / SAFe",
 "+20 lokalizacja: Kraków / zdalnie",
@@ -20875,9 +20916,9 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "nofluffjobs:0HZKLJFG",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-24",
+"published": "2026-12-26",
 "reasons": [
 "+12 rola: Product Owner",
 "+3 lokalizacja: Hybryda? – Gdańsk, Warszawa (sprawdź jak często biuro)",
@@ -20891,9 +20932,9 @@
 "score": 40,
 "seniority": "Senior",
 "skills": [
-"Lean",
 "Agile",
-"Forecasting"
+"Forecasting",
+"SAFe"
 ],
 "source": "nofluffjobs",
 "status": "check",
@@ -20989,9 +21030,9 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "nofluffjobs:0XTFOXCP",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-14",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+20 lokalizacja: Kraków – hybryda",
@@ -21027,7 +21068,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:12GNJZJN",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -21065,7 +21106,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:1NSGIG2P",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -21141,7 +21182,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:2BN0IQ3G",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -21217,7 +21258,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "nofluffjobs:2Q6GTUHC",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-25",
 "reasons": [
@@ -21232,9 +21273,9 @@
 "score": 44,
 "seniority": "Mid",
 "skills": [
-"Project management",
-"Jira",
-"E-commerce"
+"Project",
+"Management",
+"Project management"
 ],
 "source": "nofluffjobs",
 "status": "ok",
@@ -21332,9 +21373,9 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "nofluffjobs:32SC3HAH",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
-"published": "2026-12-25",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+5 widełki",
@@ -21567,7 +21608,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "nofluffjobs:4V1EGCQZ",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-18",
 "reasons": [
@@ -21604,7 +21645,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:5CCZUNYU",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-21",
 "reasons": [
@@ -21643,7 +21684,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "nofluffjobs:5UT8HLVB",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-18",
 "reasons": [
@@ -21720,7 +21761,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "nofluffjobs:610ECFSZ",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-20",
 "reasons": [
@@ -21807,9 +21848,9 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "nofluffjobs:79JLPC4B",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-25",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+20 lokalizacja: Kraków / zdalnie",
@@ -21845,7 +21886,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:7CRPSIRY",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -21960,7 +22001,7 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "nofluffjobs:8XJRLHYY",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-25",
 "reasons": [
@@ -21998,9 +22039,9 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "nofluffjobs:98UAMHUK",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-25",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+3 lokalizacja: Hybryda? – Wrocław (sprawdź jak często biuro)",
@@ -22075,7 +22116,7 @@
 "evidence": "1-2 dni w tygodniu",
 "first_seen": "2026-12-03",
 "id": "nofluffjobs:AAGALWHC",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -22223,7 +22264,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:ANHSCEZZ",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -22262,7 +22303,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "nofluffjobs:APMVQ00C",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -22300,7 +22341,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "nofluffjobs:ATNFEBUI",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -22338,7 +22379,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:AWL8KBD1",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -22450,9 +22491,9 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "nofluffjobs:B1LP33LE",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-17",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+17 lokalizacja: Zdalnie",
@@ -22487,7 +22528,7 @@
 "evidence": "",
 "first_seen": "2026-12-17",
 "id": "nofluffjobs:BK4POQHP",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -22678,9 +22719,9 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "nofluffjobs:CGN10OCG",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-14",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+20 lokalizacja: Kraków – hybryda",
@@ -22695,9 +22736,9 @@
 "score": 73,
 "seniority": "Mid",
 "skills": [
-"Change",
 "CI/CD Pipelines",
-"GitHub"
+"GitHub",
+"CMDB"
 ],
 "source": "nofluffjobs",
 "status": "ok",
@@ -22717,9 +22758,9 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "nofluffjobs:CKZTNQGA",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-25",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Scrum Master",
 "+20 lokalizacja: Kraków – hybryda",
@@ -22756,7 +22797,7 @@
 "evidence": "",
 "first_seen": "2026-12-11",
 "id": "nofluffjobs:CM2LVGYY",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-16",
 "reasons": [
@@ -22913,7 +22954,7 @@
 "evidence": "",
 "first_seen": "2026-11-29",
 "id": "nofluffjobs:CXDVGMYL",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-18",
 "reasons": [
@@ -22952,7 +22993,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:CYOFLZBG",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-20",
 "reasons": [
@@ -23103,7 +23144,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:DNEYIK7P",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -23180,7 +23221,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:DWTZYLMZ",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -23217,9 +23258,9 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "nofluffjobs:DXSSOCIN",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-24",
+"published": "2026-12-26",
 "reasons": [
 "+28 rola: PMO",
 "+3 lokalizacja: Hybryda? – Gdańsk (sprawdź jak często biuro)",
@@ -23233,9 +23274,9 @@
 "score": 54,
 "seniority": "Junior",
 "skills": [
-"Pmo",
 "PMI",
-"PM certification"
+"PM certification",
+"Agile"
 ],
 "source": "nofluffjobs",
 "status": "check",
@@ -23332,9 +23373,9 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "nofluffjobs:ED0WLPMS",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-17",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+17 lokalizacja: Zdalnie",
@@ -23485,7 +23526,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "nofluffjobs:EKYMVFH8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -23561,7 +23602,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "nofluffjobs:EOQQ5TUE",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -23599,7 +23640,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:EVASR0N1",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -23674,7 +23715,7 @@
 "evidence": "1-2 dni w tygodniu",
 "first_seen": "2026-12-03",
 "id": "nofluffjobs:F9R6QBJP",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -23858,9 +23899,9 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "nofluffjobs:FJ8BN39O",
-"last_seen": "2026-12-15",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-14",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+3 lokalizacja: Hybryda? – Lublin, Warszawa (sprawdź jak często biuro)",
@@ -23935,7 +23976,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:FR4BZUN3",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-15",
 "reasons": [
@@ -24013,9 +24054,9 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "nofluffjobs:GARDVIVL",
-"last_seen": "2026-12-25",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-24",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+3 lokalizacja: Hybryda? – Gdańsk, Gdynia, Warszawa, Łódź (sprawdź jak często biuro)",
@@ -24051,7 +24092,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "nofluffjobs:GJGSV4X6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-12",
 "reasons": [
@@ -24125,7 +24166,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "nofluffjobs:GYTORKDU",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -24142,9 +24183,9 @@
 "score": 78,
 "seniority": "Senior",
 "skills": [
+"Transformation",
 "Jira",
-"Stakeholder management",
-"AI"
+"Stakeholder management"
 ],
 "source": "nofluffjobs",
 "status": "ok",
@@ -24197,7 +24238,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:HAG5QGOU",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -24274,7 +24315,7 @@
 "evidence": "cia przedluzenia.   tryb pracy: glownie zdalny, z okazjonalnymi wizytami w biurach w poznaniu i warszawie (srednio raz",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:HDUW6WVZ",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -24314,7 +24355,7 @@
 "evidence": "2 razy w tygodniu",
 "first_seen": "2026-12-04",
 "id": "nofluffjobs:HEUBGY9B",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -24393,9 +24434,9 @@
 "evidence": "3 dni w tygodniu",
 "first_seen": "2026-12-22",
 "id": "nofluffjobs:HSWMI9RO",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-24",
+"published": "2026-12-26",
 "reasons": [
 "+28 rola: PMO",
 "+2 widełki",
@@ -24409,8 +24450,8 @@
 "score": 53,
 "seniority": "Mid",
 "skills": [
-"Pmo",
 "Finance",
+"PMO",
 "Invoice Tracking"
 ],
 "source": "nofluffjobs",
@@ -24469,7 +24510,7 @@
 "evidence": "e:   availability to work from our gliwice office twice a month, with occasional travel for client meetings  expe",
 "first_seen": "2026-12-04",
 "id": "nofluffjobs:HYVZ7D8G",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -24507,7 +24548,7 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "nofluffjobs:IA3IXCV0",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-19",
 "reasons": [
@@ -24663,7 +24704,7 @@
 "evidence": "",
 "first_seen": "2026-12-18",
 "id": "nofluffjobs:IVKODOPM",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -24713,7 +24754,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:IY0JOVEP",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -24752,7 +24793,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "nofluffjobs:IYDC7OBU",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -24791,7 +24832,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "nofluffjobs:J2SAQUQS",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-18",
 "reasons": [
@@ -24867,7 +24908,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:JDGBTNQR",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-20",
 "reasons": [
@@ -25171,7 +25212,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:KYN0MGL6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -25243,7 +25284,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "nofluffjobs:LFZRMPIJ",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -25322,7 +25363,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:LIRFYOOF",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -25359,7 +25400,7 @@
 "evidence": "",
 "first_seen": "2026-11-29",
 "id": "nofluffjobs:LTYV5POA",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -25401,7 +25442,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "nofluffjobs:LZYJ6JVU",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -25417,9 +25458,9 @@
 "score": 76,
 "seniority": "Mid",
 "skills": [
+"Transformation",
 "Change Management",
-"Waterfall",
-"Agile Methodology"
+"Waterfall"
 ],
 "source": "nofluffjobs",
 "status": "ok",
@@ -25439,7 +25480,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "nofluffjobs:M5UQGHWR",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-20",
 "reasons": [
@@ -25476,7 +25517,7 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "nofluffjobs:MC8M4UMJ",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-19",
 "reasons": [
@@ -25667,7 +25708,7 @@
 "evidence": "",
 "first_seen": "2026-12-19",
 "id": "nofluffjobs:N0UDFYHE",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -25894,7 +25935,7 @@
 "evidence": "1 day a week",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:NEJOBZOJ",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-20",
 "reasons": [
@@ -26083,7 +26124,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:NWFSS44J",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -26310,7 +26351,7 @@
 "evidence": "",
 "first_seen": "2026-12-04",
 "id": "nofluffjobs:PI72UMBU",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-21",
 "reasons": [
@@ -26349,7 +26390,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "nofluffjobs:PJXYXIEM",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -26423,7 +26464,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:PNVXEFDN",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-20",
 "reasons": [
@@ -26463,7 +26504,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:PX94VK6U",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -26500,7 +26541,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:Q3JOXJKA",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -26575,9 +26616,9 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "nofluffjobs:QBBOS0WK",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-25",
+"published": "2026-12-26",
 "reasons": [
 "+28 rola: PMO",
 "+20 lokalizacja: Kraków – hybryda",
@@ -26739,7 +26780,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "nofluffjobs:QNZPD0PH",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-18",
 "reasons": [
@@ -26852,7 +26893,7 @@
 "evidence": "",
 "first_seen": "2026-12-15",
 "id": "nofluffjobs:REBRVZEB",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-19",
 "reasons": [
@@ -27002,7 +27043,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:SFWNIPGJ",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-21",
 "reasons": [
@@ -27278,9 +27319,9 @@
 "evidence": "",
 "first_seen": "2026-12-11",
 "id": "nofluffjobs:UAVSLGQ2",
-"last_seen": "2026-12-15",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-14",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+20 lokalizacja: Kraków – hybryda",
@@ -27357,7 +27398,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "nofluffjobs:UMJCKSZO",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-20",
 "reasons": [
@@ -27396,7 +27437,7 @@
 "evidence": "",
 "first_seen": "2026-12-19",
 "id": "nofluffjobs:UORGRIFF",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-24",
 "reasons": [
@@ -27484,7 +27525,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "nofluffjobs:V3PB9EUY",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -27560,14 +27601,14 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "nofluffjobs:VE3CZEFO",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-18",
+"published": "2026-12-26",
 "reasons": [
 "+36 rola: Change Manager",
 "+3 lokalizacja: Hybryda? – Poznań (sprawdź jak często biuro)",
 "+8 widełki",
-"+23 zgodność z CV: training, dependenc, organizational change, adoption, raid, stakeholder, kpi, governance, english",
+"+23 zgodność z CV: training, dependenc, change management, adoption, raid, stakeholder, kpi, governance, english",
 "ℹ pośrednik / body leasing (nazwa firmy)"
 ],
 "role": "Change Manager",
@@ -27577,9 +27618,9 @@
 "score": 70,
 "seniority": "Mid",
 "skills": [
-"Organizational",
 "Change",
-"Go"
+"Go",
+"Stakeholder management"
 ],
 "source": "nofluffjobs",
 "status": "check",
@@ -27599,7 +27640,7 @@
 "evidence": "e:   availability to work from our gliwice office twice a month, with occasional travel for client meetings   exp",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:VEUX9TGK",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-18",
 "reasons": [
@@ -27637,7 +27678,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:VMNL1VC0",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -27675,7 +27716,7 @@
 "evidence": "",
 "first_seen": "2026-12-15",
 "id": "nofluffjobs:VUMHMTWW",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-20",
 "reasons": [
@@ -27712,9 +27753,9 @@
 "evidence": "2-3 razy w tygodniu",
 "first_seen": "2026-12-04",
 "id": "nofluffjobs:VW9UMKSN",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-17",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+8 widełki",
@@ -27749,7 +27790,7 @@
 "evidence": "2 razy w tygodniu",
 "first_seen": "2026-12-15",
 "id": "nofluffjobs:VX7FU0IL",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-20",
 "reasons": [
@@ -27786,9 +27827,9 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "nofluffjobs:W01FRJLQ",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-17",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+17 lokalizacja: Zdalnie",
@@ -27821,7 +27862,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:W93IUMFH",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-16",
 "reasons": [
@@ -27895,7 +27936,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:XA0XXNU2",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-20",
 "reasons": [
@@ -27935,9 +27976,9 @@
 "evidence": "",
 "first_seen": "2026-12-23",
 "id": "nofluffjobs:XCGIV1IZ",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-25",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+3 lokalizacja: Hybryda? – Poznań, Wrocław (sprawdź jak często biuro)",
@@ -27971,7 +28012,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:XDPZG0T5",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -28013,7 +28054,7 @@
 "evidence": "",
 "first_seen": "2026-12-04",
 "id": "nofluffjobs:XDVMG2QS",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-21",
 "reasons": [
@@ -28131,9 +28172,9 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "nofluffjobs:Y74APP3D",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-25",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Scrum Master",
 "+20 lokalizacja: Kraków – hybryda",
@@ -28393,7 +28434,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "nofluffjobs:ZCFOR2RP",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -28619,7 +28660,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "oracle:jpmc.fa.oraclecloud.com/CX_1001:https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807462",
-"last_seen": "2026-12-23",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-11-09",
 "reasons": [
@@ -28683,7 +28724,7 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "phenom:careers.marsh.com/eu/en:https://careers.marsh.com/eu/en/job/R_356664",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-12-02",
 "reasons": [
@@ -28715,7 +28756,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "phenom:careers.marsh.com/eu/en:https://careers.marsh.com/eu/en/job/R_370350",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "2026-11-25",
 "reasons": [
@@ -28780,7 +28821,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "phenom:jobs.thermofisher.com/global/en:https://jobs.thermofisher.com/global/en/job/R-01365897",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-08-31",
 "reasons": [
@@ -28844,7 +28885,7 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "phenom:jobs.thermofisher.com/global/en:https://jobs.thermofisher.com/global/en/job/R-01373159",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-01",
 "reasons": [
@@ -28875,7 +28916,7 @@
 "evidence": "",
 "first_seen": "2026-12-15",
 "id": "phenom:jobs.thermofisher.com/global/en:https://jobs.thermofisher.com/global/en/job/R-01377392",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-14",
 "reasons": [
@@ -28951,7 +28992,7 @@
 "evidence": "",
 "first_seen": "2026-12-05",
 "id": "rocketjobs:0300975f-6913-4329-b959-fc82e707b2e3",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -28990,7 +29031,7 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "rocketjobs:039c9d6c-8714-40b4-bf92-1e8b93c5ef22",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -29030,9 +29071,9 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "rocketjobs:0635cf33-624e-4528-8974-a5605b64079d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
-"published": "2026-12-23",
+"published": "2026-12-26",
 "reasons": [
 "+34 rola: Trener / L&D",
 "-40 inna branża",
@@ -29150,7 +29191,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:0aea2ed0-7cec-4757-aaf2-943eee7bb7ff",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-24",
 "reasons": [
@@ -29186,7 +29227,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "rocketjobs:0bcb4646-616f-417c-9b7b-e05fc8d7ad28",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -29313,7 +29354,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:1488fb9a-b8f0-419c-a8b3-9b6c20bf9ccf",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -29434,7 +29475,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:15a1fd48-2961-4038-9da4-d8df75508721",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -29507,7 +29548,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:1648d9f9-6ff7-4fa8-a713-0490265f756e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-25",
 "reasons": [
@@ -29549,7 +29590,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:17455a96-ce97-4d74-8616-0644f0877db6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-23",
 "reasons": [
@@ -29587,7 +29628,7 @@
 "evidence": "3 days per week",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:17605b30-cdb5-4ad5-b6be-094c9b1a4a63",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -29628,7 +29669,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "rocketjobs:1778eb5e-b5ba-49b5-9069-05c2c776734e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -29670,7 +29711,7 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "rocketjobs:17a9612c-78ad-4df2-8ad1-9757461bef08",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-23",
 "reasons": [
@@ -29708,7 +29749,7 @@
 "evidence": "coast clients.  – readiness to travel to clients 1–2 times per year (europe and/or canada).  – english proficiency at",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:1ac635ae-e332-418b-b51e-a167fdcf1f93",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -29785,9 +29826,9 @@
 "evidence": "",
 "first_seen": "2026-12-17",
 "id": "rocketjobs:1e0ab877-8a27-44ee-a7a5-a7f06df0264b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "-25 poziom junior",
@@ -29910,9 +29951,9 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:23c5f601-7845-4c87-bd70-ab938217b63b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+30 rola: Organizational Dev.",
 "-25 rola techniczna",
@@ -29950,7 +29991,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:23ea836a-ceeb-4343-b341-247dbf185ac7",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -29993,7 +30034,7 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "rocketjobs:23ee1d44-745d-44fc-903b-962771c187aa",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-25",
 "reasons": [
@@ -30110,7 +30151,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:2ae8b817-3e5e-49b2-9716-aba98ac7d0de",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -30188,7 +30229,7 @@
 "evidence": "",
 "first_seen": "2026-12-11",
 "id": "rocketjobs:2ba11499-8290-418e-9776-3e3f1fefb475",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-25",
 "reasons": [
@@ -30233,7 +30274,7 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "rocketjobs:2cd4e9e0-0029-49d7-a9fe-28baa71e4918",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -30279,7 +30320,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:2cf05e72-fb23-44fe-b0f8-507a7c31aafb",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -30314,9 +30355,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:2ebc80d5-7586-4402-903a-d98f835135d4",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+36 rola: Change Manager",
 "-15 transformacja/zmiana techniczna lub domenowa",
@@ -30355,9 +30396,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:2f1c3ffe-cbe0-456c-9375-452c067876d2",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+20 lokalizacja: Kraków / zdalnie",
@@ -30393,7 +30434,7 @@
 "evidence": "",
 "first_seen": "2026-12-05",
 "id": "rocketjobs:2f31d799-ecd4-451c-930a-658a206f6bc1",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -30431,7 +30472,7 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "rocketjobs:30f99ad7-8d7c-4830-9854-4e800bfb78dd",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-23",
 "reasons": [
@@ -30555,9 +30596,9 @@
 "evidence": "",
 "first_seen": "2026-12-17",
 "id": "rocketjobs:35224e82-e9f1-4501-b8c3-942da0020a94",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+3 lokalizacja: Hybryda? – Gdańsk, Gdynia, Warszawa (sprawdź jak często biuro)",
@@ -30630,7 +30671,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "rocketjobs:37b6c994-a2a3-4fb6-9ff3-2632d3b78ed8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -30711,9 +30752,9 @@
 "evidence": "",
 "first_seen": "2026-12-12",
 "id": "rocketjobs:3aeba0e0-de52-4aaf-bde8-9ca25306d1c8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-23",
+"published": "2026-12-26",
 "reasons": [
 "+26 rola: OKR / Portfolio",
 "+3 lokalizacja: Hybryda? – Łódź (sprawdź jak często biuro)",
@@ -30787,7 +30828,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "rocketjobs:3be2f221-4847-4924-9cf9-b6b9c8f8c91e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -30832,7 +30873,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:3dd9dfdf-3eed-4a6f-8f07-31cdff74b775",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -30873,7 +30914,7 @@
 "evidence": "",
 "first_seen": "2026-12-05",
 "id": "rocketjobs:3f57b50f-793a-46da-a7de-9defe3e3b20f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -30912,9 +30953,9 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:414705da-2fa5-4831-bf70-342487a29fbc",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+22 zgodność z CV: transformac, szkolen, zaleznosci, okr, zarzadzanie zmian, interesariusz, raportow, angielsk"
@@ -31023,7 +31064,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:4a52adb7-39ff-4c60-8e70-4055b4440a5b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -31062,7 +31103,7 @@
 "evidence": "",
 "first_seen": "2026-12-18",
 "id": "rocketjobs:4b5731d5-381a-4440-bbab-b691a8fbbf1f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -31176,7 +31217,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:50cd550e-423d-42c7-bf66-bb176c4dbe9a",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -31213,9 +31254,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:516b9c69-bef7-44b8-8610-70b46e283927",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-23",
+"published": "2026-12-26",
 "reasons": [
 "+38 rola: Scrum Master",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -31251,9 +31292,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:533a14aa-95a9-4853-8ab3-4a023898e365",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+20 lokalizacja: Kraków – hybryda",
@@ -31289,9 +31330,9 @@
 "evidence": "2 dni w tygodniu",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:53c22d2b-6c4a-4442-931a-69d8271f2323",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+8 widełki",
@@ -31327,7 +31368,7 @@
 "evidence": "",
 "first_seen": "2026-12-15",
 "id": "rocketjobs:540295d9-7623-4b81-ad2a-834f9e3062dc",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-24",
 "reasons": [
@@ -31363,9 +31404,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:54c7d779-2572-4027-acb4-e9848419f927",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+12 rola: Product Owner",
 "-25 poziom junior",
@@ -31404,7 +31445,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:54cb8eef-d27b-4023-a9aa-bd8e16451411",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -31443,7 +31484,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:5868420a-c776-47ac-b172-7c2f7f7336f7",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -31482,7 +31523,7 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "rocketjobs:5a06b6eb-b937-4a9e-97b2-d4022ce5b7a1",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -31520,7 +31561,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "rocketjobs:5cd3e24c-c468-4017-897f-4dcd87e593d6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -31557,7 +31598,7 @@
 "evidence": "2 dni w tygodniu",
 "first_seen": "2026-12-05",
 "id": "rocketjobs:5e25ba71-3c18-489d-880a-31e2e261c8ec",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -31596,7 +31637,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:5e439a23-4350-4493-90b3-1c3073f34ec7",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -31638,7 +31679,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "rocketjobs:605261cc-0880-49b9-a4c2-20623cc3cfcb",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -31680,7 +31721,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:611076dd-b6c6-44d5-a98a-7764ba8b0d02",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -31756,7 +31797,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:64f3cf52-12df-488c-8497-3d97e7f1c0e7",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -31799,7 +31840,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:672aa920-f915-40ea-94a3-23635cb7c2d8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -31840,7 +31881,7 @@
 "evidence": "",
 "first_seen": "2026-12-16",
 "id": "rocketjobs:6b0e30b4-b5c7-4615-b80d-45c3cf1a50fd",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-25",
 "reasons": [
@@ -31884,9 +31925,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:6c445896-9828-4b4a-bec6-72c0d8e1704b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+34 rola: Trener / L&D",
 "-40 inna branża",
@@ -31927,7 +31968,7 @@
 "evidence": "",
 "first_seen": "2026-12-16",
 "id": "rocketjobs:6c6cfd35-4e52-4a75-bf5b-4ee5872e3af6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-23",
 "reasons": [
@@ -32082,9 +32123,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:7223146a-2396-49f2-8dbd-80a8caa5fc0b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+20 lokalizacja: Kraków – hybryda",
@@ -32119,9 +32160,9 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "rocketjobs:73a698a9-73cb-4786-814f-241c2af5a305",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "-25 poziom junior",
@@ -32164,7 +32205,7 @@
 "evidence": "e is crucial at sollers.  a chance to be promoted twice a year and a clearly defined career path with salary for",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:754b9dc3-d24b-415c-aafe-8e23682e234f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -32201,7 +32242,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:76020fc1-6259-48ba-8d4c-c59ec6e10d03",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -32286,7 +32327,7 @@
 "evidence": "",
 "first_seen": "2026-12-15",
 "id": "rocketjobs:78c25d56-1a55-4e6f-9258-c1f8e6acb046",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-25",
 "reasons": [
@@ -32322,7 +32363,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "rocketjobs:799f1930-fe16-4828-a402-2f0de046349d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -32397,9 +32438,9 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "rocketjobs:7d4369df-4849-44bc-a306-65a40783e5ba",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-23",
+"published": "2026-12-26",
 "reasons": [
 "+36 rola: Change Manager",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -32627,7 +32668,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:85473b96-8eff-41f3-be44-36ed7479b220",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -32673,9 +32714,9 @@
 "evidence": "",
 "first_seen": "2026-12-11",
 "id": "rocketjobs:867ca8d1-09e3-4220-b8fa-477474178a73",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-22",
+"published": "2026-12-26",
 "reasons": [
 "+36 rola: Change Manager",
 "+20 lokalizacja: Kraków – hybryda",
@@ -32717,7 +32758,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "rocketjobs:88cf4f2d-97ae-4580-b91a-dc50b430ee67",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -32759,7 +32800,7 @@
 "evidence": "1-2 dni w tygodniu",
 "first_seen": "2026-12-04",
 "id": "rocketjobs:8a8cce4b-33ae-4208-b077-fae057f52907",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -32796,7 +32837,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "rocketjobs:8afbf513-e384-4578-92ec-4c9152512e10",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -32839,9 +32880,9 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "rocketjobs:8b48716d-75d5-4472-a927-97b536f7882a",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+3 lokalizacja: Hybryda? – Warszawa (sprawdź jak często biuro)",
@@ -32877,7 +32918,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:8bc2248c-8719-4406-88b8-83dbd839d944",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -32919,7 +32960,7 @@
 "evidence": "2 dni w tygodniu",
 "first_seen": "2026-12-09",
 "id": "rocketjobs:8bcfbdcb-d7cc-495b-9b0c-fd5c22fa9247",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -32959,7 +33000,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:8c6fbe55-88f9-4d6c-b883-e2bb655d82c9",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -32996,9 +33037,9 @@
 "evidence": "",
 "first_seen": "2026-12-15",
 "id": "rocketjobs:8d3b9825-08fe-40d2-adc4-342128e5c0d3",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
-"published": "2026-12-25",
+"published": "2026-12-26",
 "reasons": [
 "+32 rola: Transformacja",
 "+16 zgodność z CV: transformation, okr, portfolio, zarzadzania zmian, interesariusz, angielsk",
@@ -33032,7 +33073,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "rocketjobs:8dff6a19-ef28-4bbf-a9ee-0a53af7fd75c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -33075,7 +33116,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:8e059d82-cc03-4528-88e0-5a283eab0ba8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -33111,7 +33152,7 @@
 "evidence": "",
 "first_seen": "2026-12-19",
 "id": "rocketjobs:8f7da71c-89fd-4e0f-84eb-be57bdea47ea",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -33148,7 +33189,7 @@
 "evidence": "",
 "first_seen": "2026-12-18",
 "id": "rocketjobs:901f1a02-17a4-40a2-bdd0-6189882b6604",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -33191,7 +33232,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "rocketjobs:904d9759-0913-4058-9264-c6c6e1ca15a6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -33230,7 +33271,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "rocketjobs:9095d399-5b0c-46a1-9b35-27753ac8cf0d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -33305,7 +33346,7 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "rocketjobs:95e353c1-a664-48fd-8939-270251499042",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -33341,9 +33382,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:962eac66-7d12-4cd2-bcb5-f7022712cec8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+17 lokalizacja: Zdalnie",
@@ -33379,7 +33420,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "rocketjobs:964dee2c-a0e3-4d54-a9e1-1c216cd7bca7",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -33461,7 +33502,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "rocketjobs:975b37c7-549e-446f-b683-0a4da997ecc9",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -33505,7 +33546,7 @@
 "evidence": "",
 "first_seen": "2026-12-04",
 "id": "rocketjobs:976e8690-f6f7-45e7-b5a8-915a58065dc5",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-23",
 "reasons": [
@@ -33614,7 +33655,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:9840986c-9ea6-412b-a716-fd0b0b49590f",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -33695,9 +33736,9 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "rocketjobs:9a190098-aab6-4443-87f1-f9dbbc69fd60",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-23",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+3 lokalizacja: Hybryda? – Łódź (sprawdź jak często biuro)",
@@ -33850,7 +33891,7 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "rocketjobs:9f4f50f2-3a76-4551-87dc-0471a8279ad0",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-24",
 "reasons": [
@@ -33974,7 +34015,7 @@
 "evidence": "",
 "first_seen": "2026-12-09",
 "id": "rocketjobs:a257b790-aaea-44e0-ae2f-c4cbda76ba27",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -34015,9 +34056,9 @@
 "evidence": "",
 "first_seen": "2026-12-19",
 "id": "rocketjobs:a2c0b1a9-1ed1-4528-a48e-9f5417a8f291",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-18",
+"published": "2026-12-26",
 "reasons": [
 "+22 rola: Delivery / Program",
 "+20 lokalizacja: Kraków / zdalnie",
@@ -34134,7 +34175,7 @@
 "evidence": "",
 "first_seen": "2026-12-08",
 "id": "rocketjobs:a516647f-6a38-487e-9db5-0def1a5227af",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -34217,7 +34258,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:a5ebe483-d135-49aa-8fac-93ebcfc79572",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -34292,7 +34333,7 @@
 "evidence": "3 days per week",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:a7cca7ff-d0f3-4998-bfa7-3a347b76e22c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -34328,9 +34369,9 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:a8367016-ba78-418f-bcfb-dcc4827ad4a6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+28 rola: PMO",
 "+17 lokalizacja: Zdalnie",
@@ -34674,7 +34715,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:afd90961-45c9-4260-8eae-27032a8030cb",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -34755,7 +34796,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:b3249781-fc1e-48f4-a4f3-15f5eba56a5b",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-24",
 "reasons": [
@@ -34797,7 +34838,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:b42fc801-928d-4c02-9eb4-6abb384a252e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-22",
 "reasons": [
@@ -34831,7 +34872,7 @@
 "evidence": "3 dni w tygodniu",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:b581ec76-2ea1-405c-9d00-ac68d15afc8a",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -34869,7 +34910,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:b617c8e3-41b6-45e4-b0d4-7921cf816ec8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -34905,7 +34946,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "rocketjobs:b62d128f-bb71-447c-a409-6c50ecece325",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -35025,7 +35066,7 @@
 "evidence": "",
 "first_seen": "2026-12-01",
 "id": "rocketjobs:c0205dff-316d-4b7c-8a15-e8d20d21cec0",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -35147,7 +35188,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:c2b88fd2-10c8-4186-8a71-37b6e842e6b0",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -35268,7 +35309,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:c4cef198-b07b-4527-a6a7-dc770197f7b5",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-24",
 "reasons": [
@@ -35394,9 +35435,9 @@
 "evidence": "",
 "first_seen": "2026-12-02",
 "id": "rocketjobs:cb79489f-b2bd-4aa0-aaad-8ccf1d55b2bd",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+36 rola: Change Manager",
 "+17 lokalizacja: Zdalnie",
@@ -35468,7 +35509,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:ce63f647-8e7a-4e6f-b0b5-2cc164a41b82",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -35509,7 +35550,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:cf048a89-71a5-4af6-9436-d71329ffdba8",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-24",
 "reasons": [
@@ -35587,7 +35628,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "rocketjobs:cf3111ee-fccf-44fc-8832-d421be81c89e",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -36042,7 +36083,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:eac1dc06-378a-46a9-a336-fe79198ff13c",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-23",
 "reasons": [
@@ -36160,7 +36201,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "rocketjobs:ec96ea70-005b-4e65-9b7e-b78c2cc71090",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-22",
 "reasons": [
@@ -36242,7 +36283,7 @@
 "evidence": "",
 "first_seen": "2026-12-10",
 "id": "rocketjobs:edb58245-a889-4fee-9ecc-3a0e43d50b78",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-25",
 "reasons": [
@@ -36400,9 +36441,9 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "rocketjobs:f0aedc4e-4ec5-47d8-a2dd-839cc0c72c8d",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-21",
+"published": "2026-12-26",
 "reasons": [
 "+15 rola: Project Manager",
 "+20 lokalizacja: Kraków – hybryda",
@@ -36439,9 +36480,9 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "rocketjobs:f1587672-97d9-403a-a885-1c8ef3fb30ba",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
-"published": "2026-12-23",
+"published": "2026-12-26",
 "reasons": [
 "+30 rola: Organizational Dev.",
 "+3 lokalizacja: Hybryda? – Łódź (sprawdź jak często biuro)",
@@ -36677,7 +36718,7 @@
 "evidence": "",
 "first_seen": "2026-11-30",
 "id": "rocketjobs:fe7a071f-4a1c-402b-905d-29ed8d5e9fe6",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "hybrid",
 "published": "2026-12-23",
 "reasons": [
@@ -36717,7 +36758,7 @@
 "evidence": "",
 "first_seen": "2026-12-24",
 "id": "rocketjobs:fff5cb76-44e2-4c1e-b083-22c6c299b378",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "office",
 "published": "2026-12-23",
 "reasons": [
@@ -36821,7 +36862,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "smartrecruiters:SoftwareMind:https://jobs.smartrecruiters.com/SoftwareMind/744000163869499",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-11-26",
 "reasons": [
@@ -36854,7 +36895,7 @@
 "evidence": "",
 "first_seen": "2026-12-10",
 "id": "smartrecruiters:SoftwareMind:https://jobs.smartrecruiters.com/SoftwareMind/744000166220759",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-09",
 "reasons": [
@@ -36982,7 +37023,7 @@
 "evidence": "",
 "first_seen": "2026-12-17",
 "id": "workable:netguru:https://apply.workable.com/netguru/j/A549AED28A/",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-12-16",
 "reasons": [
@@ -37013,7 +37054,7 @@
 "evidence": "",
 "first_seen": "2026-11-27",
 "id": "workable:netguru:https://apply.workable.com/netguru/j/D2F62B23DE/",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "mode": "remote",
 "published": "2026-11-18",
 "reasons": [
@@ -37744,7 +37785,7 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "workday:aptiv/wd5/APTIV_CAREERS:https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Krakow-Poland/Hardware-Product-Owner_J000707369",
-"last_seen": "2026-12-23",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "",
 "reasons": [
@@ -37809,7 +37850,7 @@
 "evidence": "",
 "first_seen": "2026-12-03",
 "id": "workday:aptiv/wd5/APTIV_CAREERS:https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Krakow-Poland/Senior-Scrum-Coordinator_J000706838",
-"last_seen": "2026-12-23",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "",
 "reasons": [
@@ -37842,7 +37883,7 @@
 "evidence": "",
 "first_seen": "2026-12-22",
 "id": "workday:aptiv/wd5/APTIV_CAREERS:https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Krakow-Poland/Technical-Project-Manager_J000707214",
-"last_seen": "2026-12-23",
+"last_seen": "2026-12-27",
 "mode": "unknown",
 "published": "",
 "reasons": [
